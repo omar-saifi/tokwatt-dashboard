@@ -1,0 +1,96 @@
+task_id,task_label,scenario,scenario_order,is_baseline,central_recomputed_wh,change_pct
+agentic_coding_day,One developer-day of coding agents,"Baseline (F=1.72, PUE=1.13)",0,Yes,2150.0,0.0
+agentic_coding_session,One coding-agent session,"Baseline (F=1.72, PUE=1.13)",0,Yes,320.5,0.0
+agentic_task,One task delegated to an AI agent,"Baseline (F=1.72, PUE=1.13)",0,Yes,150.0,0.0
+chat_medium,Longer chat answer,"Baseline (F=1.72, PUE=1.13)",0,Yes,2.33,0.0
+chat_reasoning,Reasoning answer,"Baseline (F=1.72, PUE=1.13)",0,Yes,4.742,0.0
+chat_short,Short chat answer,"Baseline (F=1.72, PUE=1.13)",0,Yes,0.34,0.0
+extractive_qa,Extractive question answering,"Baseline (F=1.72, PUE=1.13)",0,Yes,0.00339,0.0
+image_captioning,Image captioning,"Baseline (F=1.72, PUE=1.13)",0,Yes,0.07118999999999999,0.0
+image_classification,Image classification,"Baseline (F=1.72, PUE=1.13)",0,Yes,0.007909999999999999,0.0
+image_generation,Generate one image,"Baseline (F=1.72, PUE=1.13)",0,Yes,1.22278,0.0
+long_document,Chat over a long document,"Baseline (F=1.72, PUE=1.13)",0,Yes,2.875,0.0
+masked_lm,Masked language modelling,"Baseline (F=1.72, PUE=1.13)",0,Yes,0.00339,0.0
+object_detection,Object detection,"Baseline (F=1.72, PUE=1.13)",0,Yes,0.04293999999999999,0.0
+summarization,Summarization,"Baseline (F=1.72, PUE=1.13)",0,Yes,0.055369999999999996,0.0
+text_classification,Text classification,"Baseline (F=1.72, PUE=1.13)",0,Yes,0.00226,0.0
+text_generation_10tok,Short text generation (10 tokens),"Baseline (F=1.72, PUE=1.13)",0,Yes,0.05311,0.0
+token_classification,Token classification,"Baseline (F=1.72, PUE=1.13)",0,Yes,0.00452,0.0
+very_long_input,Very long input,"Baseline (F=1.72, PUE=1.13)",0,Yes,40.0,0.0
+video_generation,Generate one short video,"Baseline (F=1.72, PUE=1.13)",0,Yes,123.70109999999998,0.0
+agentic_coding_day,One developer-day of coding agents,F = 2.0,1,No,2150.0,0.0
+agentic_coding_session,One coding-agent session,F = 2.0,1,No,320.5,0.0
+agentic_task,One task delegated to an AI agent,F = 2.0,1,No,150.0,0.0
+chat_medium,Longer chat answer,F = 2.0,1,No,2.33,0.0
+chat_reasoning,Reasoning answer,F = 2.0,1,No,4.742,0.0
+chat_short,Short chat answer,F = 2.0,1,No,0.34,0.0
+extractive_qa,Extractive question answering,F = 2.0,1,No,0.00339,0.0
+image_captioning,Image captioning,F = 2.0,1,No,0.07118999999999999,0.0
+image_classification,Image classification,F = 2.0,1,No,0.007909999999999999,0.0
+image_generation,Generate one image,F = 2.0,1,No,1.22278,0.0
+long_document,Chat over a long document,F = 2.0,1,No,2.875,0.0
+masked_lm,Masked language modelling,F = 2.0,1,No,0.00339,0.0
+object_detection,Object detection,F = 2.0,1,No,0.04293999999999999,0.0
+summarization,Summarization,F = 2.0,1,No,0.055369999999999996,0.0
+text_classification,Text classification,F = 2.0,1,No,0.00226,0.0
+text_generation_10tok,Short text generation (10 tokens),F = 2.0,1,No,0.05311,0.0
+token_classification,Token classification,F = 2.0,1,No,0.00452,0.0
+very_long_input,Very long input,F = 2.0,1,No,40.0,0.0
+video_generation,Generate one short video,F = 2.0,1,No,123.70109999999998,0.0
+agentic_coding_day,One developer-day of coding agents,PUE = 1.09,2,No,2150.0,0.0
+agentic_coding_session,One coding-agent session,PUE = 1.09,2,No,320.5,0.0
+agentic_task,One task delegated to an AI agent,PUE = 1.09,2,No,150.0,0.0
+chat_medium,Longer chat answer,PUE = 1.09,2,No,2.33,0.0
+chat_reasoning,Reasoning answer,PUE = 1.09,2,No,4.742,0.0
+chat_short,Short chat answer,PUE = 1.09,2,No,0.34,0.0
+extractive_qa,Extractive question answering,PUE = 1.09,2,No,0.0032700000000000003,-3.5398230088495413
+image_captioning,Image captioning,PUE = 1.09,2,No,0.06867000000000001,-3.5398230088495306
+image_classification,Image classification,PUE = 1.09,2,No,0.0076300000000000005,-3.5398230088495346
+image_generation,Generate one image,PUE = 1.09,2,No,1.22278,0.0
+long_document,Chat over a long document,PUE = 1.09,2,No,2.875,0.0
+masked_lm,Masked language modelling,PUE = 1.09,2,No,0.0032700000000000003,-3.5398230088495413
+object_detection,Object detection,PUE = 1.09,2,No,0.041420000000000005,-3.539823008849527
+summarization,Summarization,PUE = 1.09,2,No,0.053410000000000006,-3.539823008849539
+text_classification,Text classification,PUE = 1.09,2,No,0.00218,-3.539823008849548
+text_generation_10tok,Short text generation (10 tokens),PUE = 1.09,2,No,0.051230000000000005,-3.539823008849544
+token_classification,Token classification,PUE = 1.09,2,No,0.00436,-3.539823008849548
+very_long_input,Very long input,PUE = 1.09,2,No,40.0,0.0
+video_generation,Generate one short video,PUE = 1.09,2,No,119.32230000000001,-3.5398230088495337
+agentic_coding_day,One developer-day of coding agents,PUE = 1.27,3,No,2150.0,0.0
+agentic_coding_session,One coding-agent session,PUE = 1.27,3,No,320.5,0.0
+agentic_task,One task delegated to an AI agent,PUE = 1.27,3,No,150.0,0.0
+chat_medium,Longer chat answer,PUE = 1.27,3,No,2.33,0.0
+chat_reasoning,Reasoning answer,PUE = 1.27,3,No,4.742,0.0
+chat_short,Short chat answer,PUE = 1.27,3,No,0.34,0.0
+extractive_qa,Extractive question answering,PUE = 1.27,3,No,0.00381,12.389380530973458
+image_captioning,Image captioning,PUE = 1.27,3,No,0.08001,12.389380530973463
+image_classification,Image classification,PUE = 1.27,3,No,0.00889,12.389380530973474
+image_generation,Generate one image,PUE = 1.27,3,No,1.22278,0.0
+long_document,Chat over a long document,PUE = 1.27,3,No,2.875,0.0
+masked_lm,Masked language modelling,PUE = 1.27,3,No,0.00381,12.389380530973458
+object_detection,Object detection,PUE = 1.27,3,No,0.04826,12.389380530973465
+summarization,Summarization,PUE = 1.27,3,No,0.06223,12.389380530973462
+text_classification,Text classification,PUE = 1.27,3,No,0.00254,12.389380530973467
+text_generation_10tok,Short text generation (10 tokens),PUE = 1.27,3,No,0.05969,12.389380530973456
+token_classification,Token classification,PUE = 1.27,3,No,0.00508,12.389380530973467
+very_long_input,Very long input,PUE = 1.27,3,No,40.0,0.0
+video_generation,Generate one short video,PUE = 1.27,3,No,139.0269,12.389380530973476
+agentic_coding_day,One developer-day of coding agents,No harmonization,4,No,2150.0,0.0
+agentic_coding_session,One coding-agent session,No harmonization,4,No,320.5,0.0
+agentic_task,One task delegated to an AI agent,No harmonization,4,No,150.0,0.0
+chat_medium,Longer chat answer,No harmonization,4,No,2.33,0.0
+chat_reasoning,Reasoning answer,No harmonization,4,No,4.742,0.0
+chat_short,Short chat answer,No harmonization,4,No,0.34,0.0
+extractive_qa,Extractive question answering,No harmonization,4,No,0.003,-11.504424778761054
+image_captioning,Image captioning,No harmonization,4,No,0.063,-11.504424778761047
+image_classification,Image classification,No harmonization,4,No,0.007,-11.504424778761045
+image_generation,Generate one image,No harmonization,4,No,1.22278,0.0
+long_document,Chat over a long document,No harmonization,4,No,2.875,0.0
+masked_lm,Masked language modelling,No harmonization,4,No,0.003,-11.504424778761054
+object_detection,Object detection,No harmonization,4,No,0.038,-11.504424778761049
+summarization,Summarization,No harmonization,4,No,0.049,-11.50442477876105
+text_classification,Text classification,No harmonization,4,No,0.002,-11.504424778761054
+text_generation_10tok,Short text generation (10 tokens),No harmonization,4,No,0.047,-11.504424778761058
+token_classification,Token classification,No harmonization,4,No,0.004,-11.504424778761054
+very_long_input,Very long input,No harmonization,4,No,40.0,0.0
+video_generation,Generate one short video,No harmonization,4,No,109.47,-11.50442477876105

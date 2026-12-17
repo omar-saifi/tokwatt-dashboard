@@ -1,0 +1,17 @@
+source_id,source_name,family,n_estimates,family_order,source_total,source_order,peer_reviewed,source_type
+ALTMAN2025,Altman 2025,text,1,1,1,12,No,company_disclosure
+COUCH2026,Couch 2026,agentic,2,4,2,8,No,blog_estimate
+DEVRIES2023,de Vries 2023,text,2,1,2,9,Yes,peer_reviewed_commentary
+EPOCH2025,Epoch AI 2025,text,3,1,3,6,No,research_newsletter
+GOOGLE2025,Google 2025,text,2,1,2,7,No,company_research_preprint
+HAUSFATHER2026,Hausfather 2026,agentic,4,4,4,5,No,blog_estimate
+HFVIDEO2025,Hugging Face video benchmark 2025,video,7,3,7,3,No,benchmark_blog
+JEGHAM2025,Jegham et al. 2025,text,91,1,91,1,No,preprint
+LUCCIONI2024,Luccioni et al. 2024,classic,9,5,11,2,Yes,peer_reviewed_conference
+LUCCIONI2024,Luccioni et al. 2024,image,2,2,11,2,Yes,peer_reviewed_conference
+MISTRAL2025,Mistral AI 2025,text,1,1,1,13,No,company_lca
+MITTR2025,MIT Technology Review 2025,image,2,2,6,4,No,journalism_with_measurements
+MITTR2025,MIT Technology Review 2025,text,2,1,6,4,No,journalism_with_measurements
+MITTR2025,MIT Technology Review 2025,video,2,3,6,4,No,journalism_with_measurements
+MLENERGY2025,ML.ENERGY Benchmark,text,2,1,2,11,Yes,peer_reviewed_conference
+OVIEDO2026,Oviedo et al. 2026,text,2,1,2,10,Yes,peer_reviewed_article

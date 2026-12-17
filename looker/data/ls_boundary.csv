@@ -1,0 +1,26 @@
+component,component_label,component_order,state,state_order,n_estimates,share_pct
+Accelerators,1 Accelerators,1,yes,1,127,96.21
+Accelerators,1 Accelerators,1,approx,2,0,0.0
+Accelerators,1 Accelerators,1,partial,3,0,0.0
+Accelerators,1 Accelerators,1,no,4,0,0.0
+Accelerators,1 Accelerators,1,unknown,5,5,3.79
+Host server,2 Host server,2,yes,1,112,84.85
+Host server,2 Host server,2,approx,2,12,9.09
+Host server,2 Host server,2,partial,3,0,0.0
+Host server,2 Host server,2,no,4,3,2.27
+Host server,2 Host server,2,unknown,5,5,3.79
+Idle capacity,3 Idle capacity,3,yes,1,1,0.76
+Idle capacity,3 Idle capacity,3,approx,2,6,4.55
+Idle capacity,3 Idle capacity,3,partial,3,11,8.33
+Idle capacity,3 Idle capacity,3,no,4,107,81.06
+Idle capacity,3 Idle capacity,3,unknown,5,7,5.3
+Facility overhead (PUE),4 Facility overhead (PUE),4,yes,1,94,71.21
+Facility overhead (PUE),4 Facility overhead (PUE),4,approx,2,11,8.33
+Facility overhead (PUE),4 Facility overhead (PUE),4,partial,3,0,0.0
+Facility overhead (PUE),4 Facility overhead (PUE),4,no,4,22,16.67
+Facility overhead (PUE),4 Facility overhead (PUE),4,unknown,5,5,3.79
+Hardware manufacturing,5 Hardware manufacturing,5,yes,1,0,0.0
+Hardware manufacturing,5 Hardware manufacturing,5,approx,2,0,0.0
+Hardware manufacturing,5 Hardware manufacturing,5,partial,3,0,0.0
+Hardware manufacturing,5 Hardware manufacturing,5,no,4,127,96.21
+Hardware manufacturing,5 Hardware manufacturing,5,unknown,5,5,3.79

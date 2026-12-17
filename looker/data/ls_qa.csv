@@ -1,0 +1,11 @@
+check,value
+Rows,134
+Unique estimate_id,1
+Source IDs resolve,1
+Task IDs resolve,1
+Estimates with an energy value,132
+Reference-set rows,44
+Reference rows equal task_defaults n,1
+Interval contains point,1
+Harmonized = energy x factor,1
+Pending verification,0

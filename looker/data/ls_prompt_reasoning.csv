@@ -1,0 +1,4 @@
+prompt_size,prompt_label,prompt_order,standard_wh,reasoning_wh,n_standard,n_reasoning,reasoning_x
+short,1 short,1,0.742,2.3105,23,8,3.113881401617251
+medium,2 medium,2,2.33,5.153,23,9,2.2115879828326177
+long,3 long,3,3.696,7.237,19,9,1.9580627705627704

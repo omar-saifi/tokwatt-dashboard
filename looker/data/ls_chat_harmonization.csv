@@ -1,0 +1,34 @@
+row_key,row_label,source_name,model,method_label,energy_published_wh,energy_harmonized_wh,harmonization_factor,scaled,is_reference,in_reference_set
+TWE0113,MIT Technology Review 2025 - TWE0113,MIT Technology Review 2025,Llama 3.1 8B,Measured GPU x2,0.03167,0.03167,1.0,No,0,No
+TWE0074,Jegham et al. 2025 - TWE0074,Jegham et al. 2025,LLaMA-3.1-8B,Modeled,0.052,0.052,1.0,No,0,No
+TWE0089,Jegham et al. 2025 - TWE0089,Jegham et al. 2025,LLaMA-3.2-vision 11B,Modeled,0.078,0.078,1.0,No,0,No
+TWE0070,Jegham et al. 2025 - TWE0070,Jegham et al. 2025,LLaMA-3-8B,Modeled,0.108,0.108,1.0,No,0,No
+TWE0083,Jegham et al. 2025 - TWE0083,Jegham et al. 2025,LLaMA-3.2 1B,Modeled,0.109,0.109,1.0,No,0,No
+TWE0086,Jegham et al. 2025 - TWE0086,Jegham et al. 2025,LLaMA-3.2 3B,Modeled,0.143,0.143,1.0,No,0,No
+TWE0002,Google 2025 - TWE0002,Google 2025,Gemini Apps (models serving the median prompt),Measured,0.1,0.172,1.72,Yes,0,No
+TWE0017,Jegham et al. 2025 - TWE0017,Jegham et al. 2025,GPT-4.1 nano,Modeled,0.207,0.207,1.0,No,0,No
+TWE0095,Jegham et al. 2025 - TWE0095,Jegham et al. 2025,LLaMA-3.3 70B,Modeled,0.237,0.237,1.0,No,0,No
+TWE0001,Google 2025 - TWE0001,Google 2025,Gemini Apps (models serving the median prompt),Measured,0.24,0.24,1.0,No,1,Yes
+TWE0004,Epoch AI 2025 - TWE0004,Epoch AI 2025,GPT-4o (assumed ~100B active parameters),Modeled,0.3,0.3,1.0,No,1,Yes
+TWE0010,ML.ENERGY Benchmark - TWE0010,ML.ENERGY Benchmark,Mixtral 8x22B,Measured,0.18,0.3096,1.72,Yes,0,No
+TWE0007,Oviedo et al. 2026 - TWE0007,Oviedo et al. 2026,Frontier-scale open models (modeled),Modeled,0.31,0.31,1.0,No,1,Yes
+TWE0003,Altman 2025 - TWE0003,Altman 2025,ChatGPT (default model at the time),Disclosed,0.34,0.34,1.0,No,1,Yes
+TWE0009,ML.ENERGY Benchmark - TWE0009,ML.ENERGY Benchmark,Llama 3.1 405B,Measured,0.21,0.3612,1.72,Yes,0,No
+TWE0038,Jegham et al. 2025 - TWE0038,Jegham et al. 2025,GPT-4o (Mar '25),Modeled,0.423,0.423,1.0,No,1,Yes
+TWE0014,Jegham et al. 2025 - TWE0014,Jegham et al. 2025,GPT-4.1 mini,Modeled,0.45,0.45,1.0,No,0,No
+TWE0041,Jegham et al. 2025 - TWE0041,Jegham et al. 2025,GPT-4o mini,Modeled,0.577,0.577,1.0,No,0,No
+TWE0098,Jegham et al. 2025 - TWE0098,Jegham et al. 2025,GPT-5 (minimal reasoning),Modeled,0.67,0.67,1.0,No,1,Yes
+TWE0058,Jegham et al. 2025 - TWE0058,Jegham et al. 2025,DeepSeek-V3,Modeled,0.742,0.742,1.0,No,0,No
+TWE0072,Jegham et al. 2025 - TWE0072,Jegham et al. 2025,LLaMA-3-70B,Modeled,0.861,0.861,1.0,No,0,No
+TWE0011,Jegham et al. 2025 - TWE0011,Jegham et al. 2025,GPT-4.1,Modeled,0.871,0.871,1.0,No,0,No
+TWE0061,Jegham et al. 2025 - TWE0061,Jegham et al. 2025,Claude-3.7 Sonnet,Modeled,0.95,0.95,1.0,No,1,Yes
+TWE0064,Jegham et al. 2025 - TWE0064,Jegham et al. 2025,Claude-3.5 Sonnet,Modeled,0.973,0.973,1.0,No,0,No
+TWE0067,Jegham et al. 2025 - TWE0067,Jegham et al. 2025,Claude-3.5 Haiku,Modeled,0.975,0.975,1.0,No,0,No
+TWE0092,Jegham et al. 2025 - TWE0092,Jegham et al. 2025,LLaMA-3.2-vision 90B,Modeled,1.235,1.235,1.0,No,0,No
+TWE0077,Jegham et al. 2025 - TWE0077,Jegham et al. 2025,LLaMA-3.1-70B,Modeled,1.271,1.271,1.0,No,0,No
+TWE0044,Jegham et al. 2025 - TWE0044,Jegham et al. 2025,GPT-4 Turbo,Modeled,1.699,1.699,1.0,No,0,No
+TWE0047,Jegham et al. 2025 - TWE0047,Jegham et al. 2025,GPT-4,Modeled,1.797,1.797,1.0,No,0,No
+TWE0114,MIT Technology Review 2025 - TWE0114,MIT Technology Review 2025,Llama 3.1 405B,Measured GPU x2,1.86278,1.86278,1.0,No,0,No
+TWE0080,Jegham et al. 2025 - TWE0080,Jegham et al. 2025,LLaMA-3.1-405B,Modeled,2.226,2.226,1.0,No,0,No
+TWE0052,Jegham et al. 2025 - TWE0052,Jegham et al. 2025,DeepSeek-V3,Modeled,2.777,2.777,1.0,No,0,No
+TWE0127,de Vries 2023 - TWE0127,de Vries 2023,ChatGPT (GPT-3.5 era),Modeled,2.9,3.277,1.13,Yes,0,No

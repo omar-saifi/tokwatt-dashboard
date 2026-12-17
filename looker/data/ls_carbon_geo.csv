@@ -1,0 +1,849 @@
+task_id,task_label,country,iso_code,grid_year,intensity_gco2e_per_kwh,task_energy_wh,gco2e,log10_gco2e
+chat_short,Short chat answer,Afghanistan,AFG,2024,131.3,0.34,0.04464200000000001,-1.3502563568682655
+image_generation,Generate one image,Afghanistan,AFG,2024,131.3,1.223,0.16057990000000003,-0.7943088168742352
+video_generation,Generate one short video,Afghanistan,AFG,2024,131.3,123.7,16.24181,1.2106344257186
+agentic_task,One task delegated to an AI agent,Afghanistan,AFG,2024,131.3,150.0,19.695,1.2943559851451605
+chat_short,Short chat answer,Albania,ALB,2024,25.2,0.34,0.008568000000000001,-2.067120542176201
+image_generation,Generate one image,Albania,ALB,2024,25.2,1.223,0.030819600000000003,-1.5111730021821703
+video_generation,Generate one short video,Albania,ALB,2024,25.2,123.7,3.1172400000000002,0.49377024041066475
+agentic_task,One task delegated to an AI agent,Albania,ALB,2024,25.2,150.0,3.78,0.5774917998372253
+chat_short,Short chat answer,Algeria,DZA,2024,632.9,0.34,0.21518600000000002,-0.6671859872831982
+image_generation,Generate one image,Algeria,DZA,2024,632.9,1.223,0.7740367,-0.11123844728916796
+video_generation,Generate one short video,Algeria,DZA,2024,632.9,123.7,78.28973,1.8937047953036672
+agentic_task,One task delegated to an AI agent,Algeria,DZA,2024,632.9,150.0,94.93499999999999,1.9774263547302278
+chat_short,Short chat answer,American Samoa,ASM,2024,611.1,0.34,0.20777400000000001,-0.6824087992379183
+image_generation,Generate one image,American Samoa,ASM,2024,611.1,1.223,0.7473753000000001,-0.12646125924388793
+video_generation,Generate one short video,American Samoa,ASM,2024,611.1,123.7,75.59307000000001,1.8784819833489472
+agentic_task,One task delegated to an AI agent,American Samoa,ASM,2024,611.1,150.0,91.665,1.9622035427755078
+chat_short,Short chat answer,Angola,AGO,2024,185.4,0.34,0.06303600000000001,-1.2004113531492666
+image_generation,Generate one image,Angola,AGO,2024,185.4,1.223,0.22674420000000003,-0.6444638131552362
+video_generation,Generate one short video,Angola,AGO,2024,185.4,123.7,22.933980000000002,1.360479429437599
+agentic_task,One task delegated to an AI agent,Angola,AGO,2024,185.4,150.0,27.81,1.4442009888641594
+chat_short,Short chat answer,Antigua and Barbuda,ATG,2024,594.6,0.34,0.202164,-0.6942961780888259
+image_generation,Generate one image,Antigua and Barbuda,ATG,2024,594.6,1.223,0.7271958000000001,-0.13834863809479553
+video_generation,Generate one short video,Antigua and Barbuda,ATG,2024,594.6,123.7,73.55202,1.8665946044980397
+agentic_task,One task delegated to an AI agent,Antigua and Barbuda,ATG,2024,594.6,150.0,89.19,1.9503161639246003
+chat_short,Short chat answer,Argentina,ARG,2025,346.0,0.34,0.11764000000000001,-0.9294449841649682
+image_generation,Generate one image,Argentina,ARG,2025,346.0,1.223,0.42315800000000003,-0.3734974441709379
+video_generation,Generate one short video,Argentina,ARG,2025,346.0,123.7,42.800200000000004,1.6314457984218973
+agentic_task,One task delegated to an AI agent,Argentina,ARG,2025,346.0,150.0,51.9,1.7151673578484579
+chat_short,Short chat answer,Armenia,ARM,2025,211.9,0.34,0.07204600000000001,-1.1423901262469502
+image_generation,Generate one image,Armenia,ARM,2025,211.9,1.223,0.25915370000000004,-0.5864425862529199
+video_generation,Generate one short video,Armenia,ARM,2025,211.9,123.7,26.212030000000002,1.4185006563399152
+agentic_task,One task delegated to an AI agent,Armenia,ARM,2025,211.9,150.0,31.785,1.5022222157664757
+chat_short,Short chat answer,Aruba,ABW,2024,550.0,0.34,0.187,-0.728158393463501
+image_generation,Generate one image,Aruba,ABW,2024,550.0,1.223,0.6726500000000001,-0.17221085346947063
+video_generation,Generate one short video,Aruba,ABW,2024,550.0,123.7,68.035,1.8327323891233644
+agentic_task,One task delegated to an AI agent,Aruba,ABW,2024,550.0,150.0,82.5,1.916453948549925
+chat_short,Short chat answer,Australia,AUS,2025,525.2,0.34,0.17856800000000003,-0.7481963655403031
+image_generation,Generate one image,Australia,AUS,2025,525.2,1.223,0.6423196000000001,-0.19224882554627273
+video_generation,Generate one short video,Australia,AUS,2025,525.2,123.7,64.96724,1.8126944170465624
+agentic_task,One task delegated to an AI agent,Australia,AUS,2025,525.2,150.0,78.78,1.896415976473123
+chat_short,Short chat answer,Austria,AUT,2025,116.9,0.34,0.039746000000000004,-1.4007065717959049
+image_generation,Generate one image,Austria,AUT,2025,116.9,1.223,0.14296870000000003,-0.8447590318018743
+video_generation,Generate one short video,Austria,AUT,2025,116.9,123.7,14.460530000000002,1.1601842107909608
+agentic_task,One task delegated to an AI agent,Austria,AUT,2025,116.9,150.0,17.535,1.2439057702175214
+chat_short,Short chat answer,Azerbaijan,AZE,2025,631.9,0.34,0.214846,-0.6678727275937568
+image_generation,Generate one image,Azerbaijan,AZE,2025,631.9,1.223,0.7728137,-0.11192518759972643
+video_generation,Generate one short video,Azerbaijan,AZE,2025,631.9,123.7,78.16603,1.8930180549931088
+agentic_task,One task delegated to an AI agent,Azerbaijan,AZE,2025,631.9,150.0,94.785,1.9767396144196694
+chat_short,Short chat answer,Bahamas,BHS,2024,653.3,0.34,0.222122,-0.6534084247679323
+image_generation,Generate one image,Bahamas,BHS,2024,653.3,1.223,0.7989859,-0.09746088477390198
+video_generation,Generate one short video,Bahamas,BHS,2024,653.3,123.7,80.81321,1.9074823578189333
+agentic_task,One task delegated to an AI agent,Bahamas,BHS,2024,653.3,150.0,97.99499999999999,1.9912039172454938
+chat_short,Short chat answer,Bahrain,BHR,2024,902.2,0.34,0.306748,-0.5132182601960531
+image_generation,Generate one image,Bahrain,BHR,2024,902.2,1.223,1.1033906000000002,0.042729279797977235
+video_generation,Generate one short video,Bahrain,BHR,2024,902.2,123.7,111.60214,2.0476725223908123
+agentic_task,One task delegated to an AI agent,Bahrain,BHR,2024,902.2,150.0,135.33,2.131394081817373
+chat_short,Short chat answer,Bangladesh,BGD,2025,696.1,0.34,0.23667400000000002,-0.6258494491969564
+image_generation,Generate one image,Bangladesh,BGD,2025,696.1,1.223,0.8513303000000001,-0.06990190920292606
+video_generation,Generate one short video,Bangladesh,BGD,2025,696.1,123.7,86.10757000000001,1.935041333389909
+agentic_task,One task delegated to an AI agent,Bangladesh,BGD,2025,696.1,150.0,104.415,2.01876289281647
+chat_short,Short chat answer,Barbados,BRB,2024,594.6,0.34,0.202164,-0.6942961780888259
+image_generation,Generate one image,Barbados,BRB,2024,594.6,1.223,0.7271958000000001,-0.13834863809479553
+video_generation,Generate one short video,Barbados,BRB,2024,594.6,123.7,73.55202,1.8665946044980397
+agentic_task,One task delegated to an AI agent,Barbados,BRB,2024,594.6,150.0,89.19,1.9503161639246003
+chat_short,Short chat answer,Belarus,BLR,2025,309.2,0.34,0.105128,-0.9782815977114576
+image_generation,Generate one image,Belarus,BLR,2025,309.2,1.223,0.37815160000000003,-0.42233405771742716
+video_generation,Generate one short video,Belarus,BLR,2025,309.2,123.7,38.24804,1.582609184875408
+agentic_task,One task delegated to an AI agent,Belarus,BLR,2025,309.2,150.0,46.379999999999995,1.6663307443019684
+chat_short,Short chat answer,Belgium,BEL,2025,149.8,0.34,0.050932000000000005,-1.2930092695942972
+image_generation,Generate one image,Belgium,BEL,2025,149.8,1.223,0.18320540000000005,-0.7370617296002668
+video_generation,Generate one short video,Belgium,BEL,2025,149.8,123.7,18.530260000000002,1.2678815129925685
+agentic_task,One task delegated to an AI agent,Belgium,BEL,2025,149.8,150.0,22.470000000000002,1.351603072419129
+chat_short,Short chat answer,Belize,BLZ,2024,170.2,0.34,0.057868,-1.2375615272091758
+image_generation,Generate one image,Belize,BLZ,2024,170.2,1.223,0.2081546,-0.6816139872151454
+video_generation,Generate one short video,Belize,BLZ,2024,170.2,123.7,21.053739999999998,1.3233292553776896
+agentic_task,One task delegated to an AI agent,Belize,BLZ,2024,170.2,150.0,25.529999999999998,1.4070508148042502
+chat_short,Short chat answer,Benin,BEN,2024,584.2,0.34,0.19862800000000003,-0.7019595303202139
+image_generation,Generate one image,Benin,BEN,2024,584.2,1.223,0.7144766000000001,-0.14601199032618353
+video_generation,Generate one short video,Benin,BEN,2024,584.2,123.7,72.26554,1.8589312522666517
+agentic_task,One task delegated to an AI agent,Benin,BEN,2024,584.2,150.0,87.63000000000001,1.9426528116932122
+chat_short,Short chat answer,Bermuda,BMU,2024,639.3,0.34,0.217362,-0.6628163785238804
+image_generation,Generate one image,Bermuda,BMU,2024,639.3,1.223,0.7818639000000001,-0.1068688385298501
+video_generation,Generate one short video,Bermuda,BMU,2024,639.3,123.7,79.08140999999999,1.898074404062985
+agentic_task,One task delegated to an AI agent,Bermuda,BMU,2024,639.3,150.0,95.895,1.9817959634895457
+chat_short,Short chat answer,Bhutan,BTN,2024,23.6,0.34,0.008024000000000002,-2.0956090799876383
+image_generation,Generate one image,Bhutan,BTN,2024,23.6,1.223,0.028862800000000004,-1.539661539993608
+video_generation,Generate one short video,Bhutan,BTN,2024,23.6,123.7,2.9193200000000004,0.4652817025992273
+agentic_task,One task delegated to an AI agent,Bhutan,BTN,2024,23.6,150.0,3.54,0.5490032620257879
+chat_short,Short chat answer,Bolivia,BOL,2025,481.3,0.34,0.163642,-0.7861052212803864
+image_generation,Generate one image,Bolivia,BOL,2025,481.3,1.223,0.5886299,-0.230157681286356
+video_generation,Generate one short video,Bolivia,BOL,2025,481.3,123.7,59.53681,1.7747855613064791
+agentic_task,One task delegated to an AI agent,Bolivia,BOL,2025,481.3,150.0,72.195,1.8585071207330397
+chat_short,Short chat answer,Bosnia and Herzegovina,BIH,2025,570.6,0.34,0.194004,-0.7121893156366873
+image_generation,Generate one image,Bosnia and Herzegovina,BIH,2025,570.6,1.223,0.6978438000000001,-0.1562417756426569
+video_generation,Generate one short video,Bosnia and Herzegovina,BIH,2025,570.6,123.7,70.58322000000001,1.8487014669501782
+agentic_task,One task delegated to an AI agent,Bosnia and Herzegovina,BIH,2025,570.6,150.0,85.59,1.9324230263767388
+chat_short,Short chat answer,Botswana,BWA,2024,851.3,0.34,0.28944200000000003,-0.5384384495653736
+image_generation,Generate one image,Botswana,BWA,2024,851.3,1.223,1.0411399000000001,0.017509090428656737
+video_generation,Generate one short video,Botswana,BWA,2024,851.3,123.7,105.30581,2.0224523330214916
+agentic_task,One task delegated to an AI agent,Botswana,BWA,2024,851.3,150.0,127.695,2.1061738924480524
+chat_short,Short chat answer,Brazil,BRA,2025,110.0,0.34,0.0374,-1.4271283977995197
+image_generation,Generate one image,Brazil,BRA,2025,110.0,1.223,0.13453,-0.8711808578054894
+video_generation,Generate one short video,Brazil,BRA,2025,110.0,123.7,13.607000000000001,1.1337623847873457
+agentic_task,One task delegated to an AI agent,Brazil,BRA,2025,110.0,150.0,16.5,1.2174839442139063
+chat_short,Short chat answer,British Virgin Islands,VGB,2023,647.1,0.34,0.22001400000000002,-0.6575496831355374
+image_generation,Generate one image,British Virgin Islands,VGB,2023,647.1,1.223,0.7914033000000001,-0.10160214314150698
+video_generation,Generate one short video,British Virgin Islands,VGB,2023,647.1,123.7,80.04627,1.9033410994513282
+agentic_task,One task delegated to an AI agent,British Virgin Islands,VGB,2023,647.1,150.0,97.065,1.9870626588778888
+chat_short,Short chat answer,Brunei,BRN,2024,892.1,0.34,0.30331400000000003,-0.5181075435883638
+image_generation,Generate one image,Brunei,BRN,2024,892.1,1.223,1.0910383000000001,0.037839996405666584
+video_generation,Generate one short video,Brunei,BRN,2024,892.1,123.7,110.35277,2.042783238998502
+agentic_task,One task delegated to an AI agent,Brunei,BRN,2024,892.1,150.0,133.815,2.1265047984250622
+chat_short,Short chat answer,Bulgaria,BGR,2025,275.6,0.34,0.09370400000000001,-1.0282418697221567
+image_generation,Generate one image,Bulgaria,BGR,2025,275.6,1.223,0.33705880000000005,-0.47229432972812624
+video_generation,Generate one short video,Bulgaria,BGR,2025,275.6,123.7,34.09172,1.532648912864709
+agentic_task,One task delegated to an AI agent,Bulgaria,BGR,2025,275.6,150.0,41.34,1.6163704722912695
+chat_short,Short chat answer,Burkina Faso,BFA,2024,562.1,0.34,0.19111400000000003,-0.718707497664807
+image_generation,Generate one image,Burkina Faso,BFA,2024,562.1,1.223,0.6874483000000001,-0.1627599576707767
+video_generation,Generate one short video,Burkina Faso,BFA,2024,562.1,123.7,69.53177000000001,1.8421832849220585
+agentic_task,One task delegated to an AI agent,Burkina Faso,BFA,2024,562.1,150.0,84.315,1.925904844348619
+chat_short,Short chat answer,Burundi,BDI,2024,183.7,0.34,0.062458,-1.2044119266519366
+image_generation,Generate one image,Burundi,BDI,2024,183.7,1.223,0.2246651,-0.6484643866579062
+video_generation,Generate one short video,Burundi,BDI,2024,183.7,123.7,22.723689999999998,1.356478855934929
+agentic_task,One task delegated to an AI agent,Burundi,BDI,2024,183.7,150.0,27.554999999999996,1.4402004153614896
+chat_short,Short chat answer,Cambodia,KHM,2025,498.9,0.34,0.169626,-0.7705075790185631
+image_generation,Generate one image,Cambodia,KHM,2025,498.9,1.223,0.6101547,-0.21456003902453283
+video_generation,Generate one short video,Cambodia,KHM,2025,498.9,123.7,61.71393,1.7903832035683023
+agentic_task,One task delegated to an AI agent,Cambodia,KHM,2025,498.9,150.0,74.835,1.8741047629948628
+chat_short,Short chat answer,Cameroon,CMR,2024,225.9,0.34,0.07680600000000001,-1.1146048520373817
+image_generation,Generate one image,Cameroon,CMR,2024,225.9,1.223,0.2762757,-0.5586573120433516
+video_generation,Generate one short video,Cameroon,CMR,2024,225.9,123.7,27.943830000000002,1.4462859305494837
+agentic_task,One task delegated to an AI agent,Cameroon,CMR,2024,225.9,150.0,33.885,1.5300074899760443
+chat_short,Short chat answer,Canada,CAN,2025,190.7,0.34,0.064838,-1.1881703899117393
+image_generation,Generate one image,Canada,CAN,2025,190.7,1.223,0.23322610000000002,-0.6322228499177088
+video_generation,Generate one short video,Canada,CAN,2025,190.7,123.7,23.58959,1.3727203926751264
+agentic_task,One task delegated to an AI agent,Canada,CAN,2025,190.7,150.0,28.604999999999997,1.4564419521016867
+chat_short,Short chat answer,Cape Verde,CPV,2024,461.5,0.34,0.15691000000000002,-0.8043493775958139
+image_generation,Generate one image,Cape Verde,CPV,2024,461.5,1.223,0.5644145,-0.2484018376017836
+video_generation,Generate one short video,Cape Verde,CPV,2024,461.5,123.7,57.08755,1.7565414049910515
+agentic_task,One task delegated to an AI agent,Cape Verde,CPV,2024,461.5,150.0,69.225,1.840262964417612
+chat_short,Short chat answer,Cayman Islands,CYM,2024,633.8,0.34,0.215492,-0.6665688481034632
+image_generation,Generate one image,Cayman Islands,CYM,2024,633.8,1.223,0.7751374,-0.11062130810943284
+video_generation,Generate one short video,Cayman Islands,CYM,2024,633.8,123.7,78.40106,1.8943219344834024
+agentic_task,One task delegated to an AI agent,Cayman Islands,CYM,2024,633.8,150.0,95.07,1.978043493909963
+chat_short,Short chat answer,Central African Republic,CAF,2023,0.0,0.34,0.0,
+image_generation,Generate one image,Central African Republic,CAF,2023,0.0,1.223,0.0,
+video_generation,Generate one short video,Central African Republic,CAF,2023,0.0,123.7,0.0,
+agentic_task,One task delegated to an AI agent,Central African Republic,CAF,2023,0.0,150.0,0.0,
+chat_short,Short chat answer,Chad,TCD,2024,621.6,0.34,0.21134400000000003,-0.6750100771648869
+image_generation,Generate one image,Chad,TCD,2024,621.6,1.223,0.7602168000000001,-0.1190625371708566
+video_generation,Generate one short video,Chad,TCD,2024,621.6,123.7,76.89192,1.8858807054219784
+agentic_task,One task delegated to an AI agent,Chad,TCD,2024,621.6,150.0,93.24,1.9696022648485392
+chat_short,Short chat answer,Chile,CHL,2025,289.5,0.34,0.09843,-1.0068725148942899
+image_generation,Generate one image,Chile,CHL,2025,289.5,1.223,0.35405850000000005,-0.4509249749002595
+video_generation,Generate one short video,Chile,CHL,2025,289.5,123.7,35.81115,1.5540182676925756
+agentic_task,One task delegated to an AI agent,Chile,CHL,2025,289.5,150.0,43.425,1.6377398271191361
+chat_short,Short chat answer,China,CHN,2025,525.3,0.34,0.178602,-0.7481136821546364
+image_generation,Generate one image,China,CHN,2025,525.3,1.223,0.6424419,-0.19216614216060596
+video_generation,Generate one short video,China,CHN,2025,525.3,123.7,64.97961,1.8127771004322293
+agentic_task,One task delegated to an AI agent,China,CHN,2025,525.3,150.0,78.79499999999999,1.8964986598587896
+chat_short,Short chat answer,Colombia,COL,2025,186.8,0.34,0.06351200000000001,-1.1971442110636703
+image_generation,Generate one image,Colombia,COL,2025,186.8,1.223,0.22845640000000003,-0.64119667106964
+video_generation,Generate one short video,Colombia,COL,2025,186.8,123.7,23.107160000000004,1.3637465715231953
+agentic_task,One task delegated to an AI agent,Colombia,COL,2025,186.8,150.0,28.02,1.4474681309497557
+chat_short,Short chat answer,Comoros,COM,2023,642.9,0.34,0.218586,-0.6603776571962537
+image_generation,Generate one image,Comoros,COM,2023,642.9,1.223,0.7862667000000001,-0.10443011720222338
+video_generation,Generate one short video,Comoros,COM,2023,642.9,123.7,79.52673,1.9005131253906118
+agentic_task,One task delegated to an AI agent,Comoros,COM,2023,642.9,150.0,96.43499999999999,1.9842346848171724
+chat_short,Short chat answer,Congo,COG,2024,716.1,0.34,0.24347400000000002,-0.6135474092313279
+image_generation,Generate one image,Congo,COG,2024,716.1,1.223,0.8757903000000001,-0.057599869237297485
+video_generation,Generate one short video,Congo,COG,2024,716.1,123.7,88.58157,1.9473433733555376
+agentic_task,One task delegated to an AI agent,Congo,COG,2024,716.1,150.0,107.415,2.0310649327820984
+chat_short,Short chat answer,Cook Islands,COK,2024,250.0,0.34,0.085,-1.0705810742857071
+image_generation,Generate one image,Cook Islands,COK,2024,250.0,1.223,0.30575,-0.5146335342916769
+video_generation,Generate one short video,Cook Islands,COK,2024,250.0,123.7,30.925,1.4903097083011583
+agentic_task,One task delegated to an AI agent,Cook Islands,COK,2024,250.0,150.0,37.5,1.5740312677277188
+chat_short,Short chat answer,Costa Rica,CRI,2025,24.2,0.34,0.008228000000000001,-2.0847057169773135
+image_generation,Generate one image,Costa Rica,CRI,2025,24.2,1.223,0.0295966,-1.5287581769832832
+video_generation,Generate one short video,Costa Rica,CRI,2025,24.2,123.7,2.99354,0.47618506560955187
+agentic_task,One task delegated to an AI agent,Costa Rica,CRI,2025,24.2,150.0,3.63,0.5599066250361124
+chat_short,Short chat answer,Cote d'Ivoire,CIV,2024,405.0,0.34,0.13770000000000002,-0.8610660597430763
+image_generation,Generate one image,Cote d'Ivoire,CIV,2024,405.0,1.223,0.49531500000000006,-0.3051185197490459
+video_generation,Generate one short video,Cote d'Ivoire,CIV,2024,405.0,123.7,50.0985,1.6998247228437893
+agentic_task,One task delegated to an AI agent,Cote d'Ivoire,CIV,2024,405.0,150.0,60.75,1.7835462822703498
+chat_short,Short chat answer,Croatia,HRV,2025,158.5,0.34,0.05389000000000001,-1.2684918164039745
+image_generation,Generate one image,Croatia,HRV,2025,158.5,1.223,0.19384550000000003,-0.7125442764099441
+video_generation,Generate one short video,Croatia,HRV,2025,158.5,123.7,19.606450000000002,1.292398966182891
+agentic_task,One task delegated to an AI agent,Croatia,HRV,2025,158.5,150.0,23.775,1.3761205256094515
+chat_short,Short chat answer,Cuba,CUB,2024,642.8,0.34,0.218552,-0.6604452148664379
+image_generation,Generate one image,Cuba,CUB,2024,642.8,1.223,0.7861444000000001,-0.10449767487240756
+video_generation,Generate one short video,Cuba,CUB,2024,642.8,123.7,79.51436,1.9004455677204275
+agentic_task,One task delegated to an AI agent,Cuba,CUB,2024,642.8,150.0,96.41999999999999,1.984167127146988
+chat_short,Short chat answer,Cyprus,CYP,2025,489.0,0.34,0.16626000000000002,-0.7792122238341246
+image_generation,Generate one image,Cyprus,CYP,2025,489.0,1.223,0.5980470000000001,-0.22326468384009424
+video_generation,Generate one short video,Cyprus,CYP,2025,489.0,123.7,60.4893,1.7816785587527408
+agentic_task,One task delegated to an AI agent,Cyprus,CYP,2025,489.0,150.0,73.35,1.8654001181793014
+chat_short,Short chat answer,Czechia,CZE,2025,401.5,0.34,0.13651000000000002,-0.8648355333430451
+image_generation,Generate one image,Czechia,CZE,2025,401.5,1.223,0.49103450000000004,-0.30888799334901473
+video_generation,Generate one short video,Czechia,CZE,2025,401.5,123.7,49.66555,1.6960552492438203
+agentic_task,One task delegated to an AI agent,Czechia,CZE,2025,401.5,150.0,60.224999999999994,1.779776808670381
+chat_short,Short chat answer,Democratic Republic of Congo,COD,2024,27.6,0.34,0.009384000000000002,-2.027612000892527
+image_generation,Generate one image,Democratic Republic of Congo,COD,2024,27.6,1.223,0.03375480000000001,-1.4716644608984968
+video_generation,Generate one short video,Democratic Republic of Congo,COD,2024,27.6,123.7,3.4141200000000005,0.5332787816943384
+agentic_task,One task delegated to an AI agent,Democratic Republic of Congo,COD,2024,27.6,150.0,4.14,0.617000341120899
+chat_short,Short chat answer,Denmark,DNK,2025,114.4,0.34,0.03889600000000001,-1.4100950585007395
+image_generation,Generate one image,Denmark,DNK,2025,114.4,1.223,0.1399112,-0.8541475185067091
+video_generation,Generate one short video,Denmark,DNK,2025,114.4,123.7,14.151280000000002,1.1507957240861262
+agentic_task,One task delegated to an AI agent,Denmark,DNK,2025,114.4,150.0,17.16,1.2345172835126867
+chat_short,Short chat answer,Djibouti,DJI,2024,450.0,0.34,0.15300000000000002,-0.8153085691824011
+image_generation,Generate one image,Djibouti,DJI,2024,450.0,1.223,0.55035,-0.25936102918837084
+video_generation,Generate one short video,Djibouti,DJI,2024,450.0,123.7,55.665,1.7455822134044643
+agentic_task,One task delegated to an AI agent,Djibouti,DJI,2024,450.0,150.0,67.5,1.8293037728310249
+chat_short,Short chat answer,Dominica,DMA,2023,600.0,0.34,0.20400000000000001,-0.6903698325741012
+image_generation,Generate one image,Dominica,DMA,2023,600.0,1.223,0.7338000000000001,-0.13442229258007082
+video_generation,Generate one short video,Dominica,DMA,2023,600.0,123.7,74.22,1.8705209500127642
+agentic_task,One task delegated to an AI agent,Dominica,DMA,2023,600.0,150.0,90.0,1.9542425094393248
+chat_short,Short chat answer,Dominican Republic,DOM,2025,537.5,0.34,0.18275000000000002,-0.7381426143701019
+image_generation,Generate one image,Dominican Republic,DOM,2025,537.5,1.223,0.6573625000000001,-0.18219507437607155
+video_generation,Generate one short video,Dominican Republic,DOM,2025,537.5,123.7,66.48875,1.8227481682167637
+agentic_task,One task delegated to an AI agent,Dominican Republic,DOM,2025,537.5,150.0,80.625,1.9064697276433242
+chat_short,Short chat answer,East Timor,TLS,2024,666.7,0.34,0.22667800000000002,-0.6445906278321809
+image_generation,Generate one image,East Timor,TLS,2024,666.7,1.223,0.8153741000000001,-0.08864308783815057
+video_generation,Generate one short video,East Timor,TLS,2024,666.7,123.7,82.47079000000001,1.9163001547546845
+agentic_task,One task delegated to an AI agent,East Timor,TLS,2024,666.7,150.0,100.00500000000001,2.000021714181245
+chat_short,Short chat answer,Ecuador,ECU,2025,159.0,0.34,0.054060000000000004,-1.2671239586372933
+image_generation,Generate one image,Ecuador,ECU,2025,159.0,1.223,0.19445700000000002,-0.711176418643263
+video_generation,Generate one short video,Ecuador,ECU,2025,159.0,123.7,19.668300000000002,1.293766823949572
+agentic_task,One task delegated to an AI agent,Ecuador,ECU,2025,159.0,150.0,23.849999999999998,1.3774883833761327
+chat_short,Short chat answer,Egypt,EGY,2025,563.2,0.34,0.19148800000000002,-0.717858436823689
+image_generation,Generate one image,Egypt,EGY,2025,563.2,1.223,0.6887936000000001,-0.16191089682965865
+video_generation,Generate one short video,Egypt,EGY,2025,563.2,123.7,69.66784000000001,1.8430323457631765
+agentic_task,One task delegated to an AI agent,Egypt,EGY,2025,563.2,150.0,84.48,1.926753905189737
+chat_short,Short chat answer,El Salvador,SLV,2025,139.3,0.34,0.04736200000000001,-1.3245699665337813
+image_generation,Generate one image,El Salvador,SLV,2025,139.3,1.223,0.17036390000000004,-0.768622426539751
+video_generation,Generate one short video,El Salvador,SLV,2025,139.3,123.7,17.23141,1.236320816053084
+agentic_task,One task delegated to an AI agent,El Salvador,SLV,2025,139.3,150.0,20.895,1.3200423754796446
+chat_short,Short chat answer,Equatorial Guinea,GNQ,2024,644.3,0.34,0.219062,-0.6594329516113986
+image_generation,Generate one image,Equatorial Guinea,GNQ,2024,644.3,1.223,0.7879789,-0.10348541161736825
+video_generation,Generate one short video,Equatorial Guinea,GNQ,2024,644.3,123.7,79.69991,1.9014578309754668
+agentic_task,One task delegated to an AI agent,Equatorial Guinea,GNQ,2024,644.3,150.0,96.645,1.9851793904020274
+chat_short,Short chat answer,Eritrea,ERI,2024,577.8,0.34,0.196452,-0.7067435454495667
+image_generation,Generate one image,Eritrea,ERI,2024,577.8,1.223,0.7066494,-0.1507960054555364
+video_generation,Generate one short video,Eritrea,ERI,2024,577.8,123.7,71.47386,1.854147237137299
+agentic_task,One task delegated to an AI agent,Eritrea,ERI,2024,577.8,150.0,86.66999999999999,1.9378687965638592
+chat_short,Short chat answer,Estonia,EST,2025,319.1,0.34,0.10849400000000002,-0.9645942787642343
+image_generation,Generate one image,Estonia,EST,2025,319.1,1.223,0.3902593000000001,-0.408646738770204
+video_generation,Generate one short video,Estonia,EST,2025,319.1,123.7,39.47267,1.596296503822631
+agentic_task,One task delegated to an AI agent,Estonia,EST,2025,319.1,150.0,47.865,1.6800180632491917
+chat_short,Short chat answer,Eswatini,SWZ,2024,131.2,0.34,0.044608,-1.3505872479181034
+image_generation,Generate one image,Eswatini,SWZ,2024,131.2,1.223,0.1604576,-0.794639707924073
+video_generation,Generate one short video,Eswatini,SWZ,2024,131.2,123.7,16.22944,1.210303534668762
+agentic_task,One task delegated to an AI agent,Eswatini,SWZ,2024,131.2,150.0,19.679999999999996,1.2940250940953226
+chat_short,Short chat answer,Ethiopia,ETH,2025,23.1,0.34,0.007854000000000002,-2.1049091030656006
+image_generation,Generate one image,Ethiopia,ETH,2025,23.1,1.223,0.028251300000000003,-1.54896156307157
+video_generation,Generate one short video,Ethiopia,ETH,2025,23.1,123.7,2.85747,0.455981679521265
+agentic_task,One task delegated to an AI agent,Ethiopia,ETH,2025,23.1,150.0,3.4650000000000003,0.5397032389478256
+chat_short,Short chat answer,Falkland Islands,FLK,2023,1000.0,0.34,0.34,-0.46852108295774486
+image_generation,Generate one image,Falkland Islands,FLK,2023,1000.0,1.223,1.223,0.08742645703628549
+video_generation,Generate one short video,Falkland Islands,FLK,2023,1000.0,123.7,123.7,2.0923696996291206
+agentic_task,One task delegated to an AI agent,Falkland Islands,FLK,2023,1000.0,150.0,150.0,2.1760912590556813
+chat_short,Short chat answer,Faroe Islands,FRO,2023,346.9,0.34,0.117946,-0.9283167831156851
+image_generation,Generate one image,Faroe Islands,FRO,2023,346.9,1.223,0.42425870000000004,-0.37236924312165465
+video_generation,Generate one short video,Faroe Islands,FRO,2023,346.9,123.7,42.91153,1.6325739994711805
+agentic_task,One task delegated to an AI agent,Faroe Islands,FRO,2023,346.9,150.0,52.035,1.716295558897741
+chat_short,Short chat answer,Fiji,FJI,2024,278.3,0.34,0.09462200000000001,-1.0240078766237017
+image_generation,Generate one image,Fiji,FJI,2024,278.3,1.223,0.3403609000000001,-0.4680603366296715
+video_generation,Generate one short video,Fiji,FJI,2024,278.3,123.7,34.42571,1.5368829059631637
+agentic_task,One task delegated to an AI agent,Fiji,FJI,2024,278.3,150.0,41.745,1.6206044653897242
+chat_short,Short chat answer,Finland,FIN,2025,57.5,0.34,0.01955,-1.7088532382681143
+image_generation,Generate one image,Finland,FIN,2025,57.5,1.223,0.07032250000000001,-1.152905698274084
+video_generation,Generate one short video,Finland,FIN,2025,57.5,123.7,7.11275,0.8520375443187511
+agentic_task,One task delegated to an AI agent,Finland,FIN,2025,57.5,150.0,8.625,0.9357591037453117
+chat_short,Short chat answer,France,FRA,2025,41.4,0.34,0.014076,-1.851520741836846
+image_generation,Generate one image,France,FRA,2025,41.4,1.223,0.0506322,-1.2955732018428157
+video_generation,Generate one short video,France,FRA,2025,41.4,123.7,5.12118,0.7093700407500196
+agentic_task,One task delegated to an AI agent,France,FRA,2025,41.4,150.0,6.21,0.7930916001765802
+chat_short,Short chat answer,French Guiana,GUF,2023,244.9,0.34,0.083266,-1.0795322978330306
+image_generation,Generate one image,French Guiana,GUF,2023,244.9,1.223,0.2995127,-0.5235847578390004
+video_generation,Generate one short video,French Guiana,GUF,2023,244.9,123.7,30.294130000000003,1.4813584847538348
+agentic_task,One task delegated to an AI agent,French Guiana,GUF,2023,244.9,150.0,36.735,1.5650800441803954
+chat_short,Short chat answer,French Polynesia,PYF,2024,430.6,0.34,0.146404,-0.8344470574702765
+image_generation,Generate one image,French Polynesia,PYF,2024,430.6,1.223,0.5266238000000001,-0.2784995174762461
+video_generation,Generate one short video,French Polynesia,PYF,2024,430.6,123.7,53.26522000000001,1.7264437251165892
+agentic_task,One task delegated to an AI agent,French Polynesia,PYF,2024,430.6,150.0,64.59,1.8101652845431497
+chat_short,Short chat answer,Gabon,GAB,2024,523.1,0.34,0.177854,-0.7499363629303089
+image_generation,Generate one image,Gabon,GAB,2024,523.1,1.223,0.6397513000000001,-0.19398882293627842
+video_generation,Generate one short video,Gabon,GAB,2024,523.1,123.7,64.70747,1.8109544196565566
+agentic_task,One task delegated to an AI agent,Gabon,GAB,2024,523.1,150.0,78.465,1.8946759790831174
+chat_short,Short chat answer,Gambia,GMB,2024,666.7,0.34,0.22667800000000002,-0.6445906278321809
+image_generation,Generate one image,Gambia,GMB,2024,666.7,1.223,0.8153741000000001,-0.08864308783815057
+video_generation,Generate one short video,Gambia,GMB,2024,666.7,123.7,82.47079000000001,1.9163001547546845
+agentic_task,One task delegated to an AI agent,Gambia,GMB,2024,666.7,150.0,100.00500000000001,2.000021714181245
+chat_short,Short chat answer,Georgia,GEO,2025,145.9,0.34,0.049606000000000004,-1.3044657910642932
+image_generation,Generate one image,Georgia,GEO,2025,145.9,1.223,0.17843570000000003,-0.7485182510702628
+video_generation,Generate one short video,Georgia,GEO,2025,145.9,123.7,18.04783,1.2564249915225723
+agentic_task,One task delegated to an AI agent,Georgia,GEO,2025,145.9,150.0,21.885,1.3401465509491328
+chat_short,Short chat answer,Germany,DEU,2025,329.6,0.34,0.11206400000000001,-0.9505338799326667
+image_generation,Generate one image,Germany,DEU,2025,329.6,1.223,0.4031008000000001,-0.39458633993863623
+video_generation,Generate one short video,Germany,DEU,2025,329.6,123.7,40.77152,1.6103569026541988
+agentic_task,One task delegated to an AI agent,Germany,DEU,2025,329.6,150.0,49.440000000000005,1.6940784620807594
+chat_short,Short chat answer,Ghana,GHA,2024,468.9,0.34,0.159426,-0.7974408502188955
+image_generation,Generate one image,Ghana,GHA,2024,468.9,1.223,0.5734647,-0.24149331022486514
+video_generation,Generate one short video,Ghana,GHA,2024,468.9,123.7,58.00293,1.76344993236797
+agentic_task,One task delegated to an AI agent,Ghana,GHA,2024,468.9,150.0,70.335,1.8471714917945306
+chat_short,Short chat answer,Gibraltar,GIB,2024,590.9,0.34,0.200906,-0.6970070929780784
+image_generation,Generate one image,Gibraltar,GIB,2024,590.9,1.223,0.7226707,-0.14105955298404807
+video_generation,Generate one short video,Gibraltar,GIB,2024,590.9,123.7,73.09433,1.8638836896087871
+agentic_task,One task delegated to an AI agent,Gibraltar,GIB,2024,590.9,150.0,88.63499999999999,1.9476052490353477
+chat_short,Short chat answer,Greece,GRC,2025,315.1,0.34,0.10713400000000002,-0.9700726797837451
+image_generation,Generate one image,Greece,GRC,2025,315.1,1.223,0.3853673000000001,-0.41412513978971477
+video_generation,Generate one short video,Greece,GRC,2025,315.1,123.7,38.97787,1.5908181028031203
+agentic_task,One task delegated to an AI agent,Greece,GRC,2025,315.1,150.0,47.265,1.6745396622296809
+chat_short,Short chat answer,Greenland,GRL,2024,150.0,0.34,0.051000000000000004,-1.2924298239020635
+image_generation,Generate one image,Greenland,GRL,2024,150.0,1.223,0.18345000000000003,-0.7364822839080332
+video_generation,Generate one short video,Greenland,GRL,2024,150.0,123.7,18.555,1.268460958684802
+agentic_task,One task delegated to an AI agent,Greenland,GRL,2024,150.0,150.0,22.5,1.3521825181113625
+chat_short,Short chat answer,Grenada,GRD,2024,666.7,0.34,0.22667800000000002,-0.6445906278321809
+image_generation,Generate one image,Grenada,GRD,2024,666.7,1.223,0.8153741000000001,-0.08864308783815057
+video_generation,Generate one short video,Grenada,GRD,2024,666.7,123.7,82.47079000000001,1.9163001547546845
+agentic_task,One task delegated to an AI agent,Grenada,GRD,2024,666.7,150.0,100.00500000000001,2.000021714181245
+chat_short,Short chat answer,Guadeloupe,GLP,2023,497.0,0.34,0.16898000000000002,-0.7721646942244127
+image_generation,Generate one image,Guadeloupe,GLP,2023,497.0,1.223,0.607831,-0.2162171542303824
+video_generation,Generate one short video,Guadeloupe,GLP,2023,497.0,123.7,61.4789,1.7887260883624527
+agentic_task,One task delegated to an AI agent,Guadeloupe,GLP,2023,497.0,150.0,74.55,1.8724476477890133
+chat_short,Short chat answer,Guam,GUM,2024,607.5,0.34,0.20655,-0.684974800687395
+image_generation,Generate one image,Guam,GUM,2024,607.5,1.223,0.7429725,-0.1290272606933647
+video_generation,Generate one short video,Guam,GUM,2024,607.5,123.7,75.14775,1.8759159818994704
+agentic_task,One task delegated to an AI agent,Guam,GUM,2024,607.5,150.0,91.125,1.959637541326031
+chat_short,Short chat answer,Guatemala,GTM,2024,301.5,0.34,0.10251,-0.9892337664815747
+image_generation,Generate one image,Guatemala,GTM,2024,301.5,1.223,0.3687345,-0.4332862264875444
+video_generation,Generate one short video,Guatemala,GTM,2024,301.5,123.7,37.29555,1.5716570161052907
+agentic_task,One task delegated to an AI agent,Guatemala,GTM,2024,301.5,150.0,45.225,1.6553785755318513
+chat_short,Short chat answer,Guinea,GIN,2024,181.1,0.34,0.061574000000000004,-1.2106026326436865
+image_generation,Generate one image,Guinea,GIN,2024,181.1,1.223,0.22148530000000002,-0.654655092649656
+video_generation,Generate one short video,Guinea,GIN,2024,181.1,123.7,22.40207,1.3502881499431791
+agentic_task,One task delegated to an AI agent,Guinea,GIN,2024,181.1,150.0,27.165,1.4340097093697397
+chat_short,Short chat answer,Guinea-Bissau,GNB,2024,625.0,0.34,0.21250000000000002,-0.6726410656136697
+image_generation,Generate one image,Guinea-Bissau,GNB,2024,625.0,1.223,0.764375,-0.1166935256196393
+video_generation,Generate one short video,Guinea-Bissau,GNB,2024,625.0,123.7,77.3125,1.888249716973196
+agentic_task,One task delegated to an AI agent,Guinea-Bissau,GNB,2024,625.0,150.0,93.75,1.9719712763997563
+chat_short,Short chat answer,Guyana,GUY,2024,644.9,0.34,0.21926600000000002,-0.659028706020403
+image_generation,Generate one image,Guyana,GUY,2024,644.9,1.223,0.7887127,-0.10308116602637268
+video_generation,Generate one short video,Guyana,GUY,2024,644.9,123.7,79.77413,1.9018620765664624
+agentic_task,One task delegated to an AI agent,Guyana,GUY,2024,644.9,150.0,96.735,1.985583635993023
+chat_short,Short chat answer,Haiti,HTI,2024,534.9,0.34,0.181866,-0.7402484850627279
+image_generation,Generate one image,Haiti,HTI,2024,534.9,1.223,0.6541827,-0.18430094506869749
+video_generation,Generate one short video,Haiti,HTI,2024,534.9,123.7,66.16713,1.8206422975241376
+agentic_task,One task delegated to an AI agent,Haiti,HTI,2024,534.9,150.0,80.235,1.9043638569506982
+chat_short,Short chat answer,Honduras,HND,2024,322.1,0.34,0.10951400000000001,-0.9605303581380534
+image_generation,Generate one image,Honduras,HND,2024,322.1,1.223,0.39392830000000006,-0.4045828181440231
+video_generation,Generate one short video,Honduras,HND,2024,322.1,123.7,39.843770000000006,1.600360424448812
+agentic_task,One task delegated to an AI agent,Honduras,HND,2024,322.1,150.0,48.315000000000005,1.6840819838753727
+chat_short,Short chat answer,Hong Kong,HKG,2024,675.5,0.34,0.22967,-0.6388957295996954
+image_generation,Generate one image,Hong Kong,HKG,2024,675.5,1.223,0.8261365,-0.08294818960566512
+video_generation,Generate one short video,Hong Kong,HKG,2024,675.5,123.7,83.55935000000001,1.92199505298717
+agentic_task,One task delegated to an AI agent,Hong Kong,HKG,2024,675.5,150.0,101.325,2.0057166124137304
+chat_short,Short chat answer,Hungary,HUN,2025,163.0,0.34,0.055420000000000004,-1.256333478553787
+image_generation,Generate one image,Hungary,HUN,2025,163.0,1.223,0.19934900000000003,-0.7003859385597566
+video_generation,Generate one short video,Hungary,HUN,2025,163.0,123.7,20.1631,1.3045573040330785
+agentic_task,One task delegated to an AI agent,Hungary,HUN,2025,163.0,150.0,24.45,1.388278863459639
+chat_short,Short chat answer,Iceland,ISL,2024,27.8,0.34,0.009452,-2.0244762870396684
+image_generation,Generate one image,Iceland,ISL,2024,27.8,1.223,0.033999400000000006,-1.4685287470456383
+video_generation,Generate one short video,Iceland,ISL,2024,27.8,123.7,3.43886,0.536414495547197
+agentic_task,One task delegated to an AI agent,Iceland,ISL,2024,27.8,150.0,4.17,0.6201360549737576
+chat_short,Short chat answer,India,IND,2025,670.1,0.34,0.22783400000000004,-0.64238146502183
+image_generation,Generate one image,India,IND,2025,670.1,1.223,0.8195323000000001,-0.08643392502779972
+video_generation,Generate one short video,India,IND,2025,670.1,123.7,82.89137000000001,1.9185093175650354
+agentic_task,One task delegated to an AI agent,India,IND,2025,670.1,150.0,100.515,2.002230876991596
+chat_short,Short chat answer,Indonesia,IDN,2024,680.2,0.34,0.23126800000000003,-0.6358844553610414
+image_generation,Generate one image,Indonesia,IDN,2024,680.2,1.223,0.8318846000000002,-0.0799369153670111
+video_generation,Generate one short video,Indonesia,IDN,2024,680.2,123.7,84.14074000000001,1.925006327225824
+agentic_task,One task delegated to an AI agent,Indonesia,IDN,2024,680.2,150.0,102.03,2.0087278866523848
+chat_short,Short chat answer,Iran,IRN,2025,659.5,0.34,0.22423,-0.6493062830753608
+image_generation,Generate one image,Iran,IRN,2025,659.5,1.223,0.8065685000000001,-0.09335874308133035
+video_generation,Generate one short video,Iran,IRN,2025,659.5,123.7,81.58015,1.9115844995115048
+agentic_task,One task delegated to an AI agent,Iran,IRN,2025,659.5,150.0,98.925,1.9953060589380653
+chat_short,Short chat answer,Iraq,IRQ,2024,683.1,0.34,0.23225400000000002,-0.6340367976229396
+image_generation,Generate one image,Iraq,IRQ,2024,683.1,1.223,0.8354313000000001,-0.07808925762890925
+video_generation,Generate one short video,Iraq,IRQ,2024,683.1,123.7,84.49947,1.926853984963926
+agentic_task,One task delegated to an AI agent,Iraq,IRQ,2024,683.1,150.0,102.465,2.0105755443904867
+chat_short,Short chat answer,Ireland,IRL,2025,256.5,0.34,0.08721000000000001,-1.0594337135099097
+image_generation,Generate one image,Ireland,IRL,2025,256.5,1.223,0.3136995,-0.5034861735158794
+video_generation,Generate one short video,Ireland,IRL,2025,256.5,123.7,31.72905,1.5014570690769558
+agentic_task,One task delegated to an AI agent,Ireland,IRL,2025,256.5,150.0,38.475,1.5851786285035163
+chat_short,Short chat answer,Israel,ISR,2025,492.7,0.34,0.167518,-0.7759385206828358
+image_generation,Generate one image,Israel,ISR,2025,492.7,1.223,0.6025721,-0.21999098068880538
+video_generation,Generate one short video,Israel,ISR,2025,492.7,123.7,60.94699,1.7849522619040297
+agentic_task,One task delegated to an AI agent,Israel,ISR,2025,492.7,150.0,73.905,1.8686738213305905
+chat_short,Short chat answer,Italy,ITA,2025,284.8,0.34,0.09683200000000002,-1.013981097992926
+image_generation,Generate one image,Italy,ITA,2025,284.8,1.223,0.3483104000000001,-0.45803355799889567
+video_generation,Generate one short video,Italy,ITA,2025,284.8,123.7,35.229760000000006,1.5469096845939394
+agentic_task,One task delegated to an AI agent,Italy,ITA,2025,284.8,150.0,42.72,1.6306312440205
+chat_short,Short chat answer,Jamaica,JAM,2024,563.0,0.34,0.19142,-0.7180126881063986
+image_generation,Generate one image,Jamaica,JAM,2024,563.0,1.223,0.6885490000000001,-0.16206514811236827
+video_generation,Generate one short video,Jamaica,JAM,2024,563.0,123.7,69.6431,1.8428780944804668
+agentic_task,One task delegated to an AI agent,Jamaica,JAM,2024,563.0,150.0,84.45,1.9265996539070276
+chat_short,Short chat answer,Japan,JPN,2025,477.3,0.34,0.162282,-0.7897296485915009
+image_generation,Generate one image,Japan,JPN,2025,477.3,1.223,0.5837379,-0.23378210859747056
+video_generation,Generate one short video,Japan,JPN,2025,477.3,123.7,59.042010000000005,1.7711611339953646
+agentic_task,One task delegated to an AI agent,Japan,JPN,2025,477.3,150.0,71.595,1.8548826934219251
+chat_short,Short chat answer,Jordan,JOR,2024,529.8,0.34,0.180132,-0.7444091289965327
+image_generation,Generate one image,Jordan,JOR,2024,529.8,1.223,0.6479454,-0.18846158900250232
+video_generation,Generate one short video,Jordan,JOR,2024,529.8,123.7,65.53626,1.8164816535903328
+agentic_task,One task delegated to an AI agent,Jordan,JOR,2024,529.8,150.0,79.46999999999998,1.9002032130168933
+chat_short,Short chat answer,Kazakhstan,KAZ,2025,805.3,0.34,0.273802,-0.5625633838653178
+image_generation,Generate one image,Kazakhstan,KAZ,2025,805.3,1.223,0.9848819000000001,-0.006615843871287426
+video_generation,Generate one short video,Kazakhstan,KAZ,2025,805.3,123.7,99.61561,1.9983273987215477
+agentic_task,One task delegated to an AI agent,Kazakhstan,KAZ,2025,805.3,150.0,120.79499999999999,2.0820489581481083
+chat_short,Short chat answer,Kenya,KEN,2025,95.4,0.34,0.032436000000000006,-1.4889727082536497
+image_generation,Generate one image,Kenya,KEN,2025,95.4,1.223,0.11667420000000002,-0.9330251682596193
+video_generation,Generate one short video,Kenya,KEN,2025,95.4,123.7,11.800980000000001,1.0719180743332157
+agentic_task,One task delegated to an AI agent,Kenya,KEN,2025,95.4,150.0,14.31,1.1556396337597763
+chat_short,Short chat answer,Kiribati,KIR,2024,500.0,0.34,0.17,-0.7695510786217261
+image_generation,Generate one image,Kiribati,KIR,2024,500.0,1.223,0.6115,-0.2136035386276957
+video_generation,Generate one short video,Kiribati,KIR,2024,500.0,123.7,61.85,1.7913397039651395
+agentic_task,One task delegated to an AI agent,Kiribati,KIR,2024,500.0,150.0,75.0,1.8750612633917
+chat_short,Short chat answer,Kuwait,KWT,2025,635.3,0.34,0.216002,-0.665542227622483
+image_generation,Generate one image,Kuwait,KWT,2025,635.3,1.223,0.7769719,-0.10959468762845269
+video_generation,Generate one short video,Kuwait,KWT,2025,635.3,123.7,78.58661,1.8953485549643825
+agentic_task,One task delegated to an AI agent,Kuwait,KWT,2025,635.3,150.0,95.29499999999999,1.979070114390943
+chat_short,Short chat answer,Kyrgyzstan,KGZ,2025,152.7,0.34,0.051918,-1.2846820459013237
+image_generation,Generate one image,Kyrgyzstan,KGZ,2025,152.7,1.223,0.1867521,-0.7287345059072934
+video_generation,Generate one short video,Kyrgyzstan,KGZ,2025,152.7,123.7,18.88899,1.276208736685542
+agentic_task,One task delegated to an AI agent,Kyrgyzstan,KGZ,2025,152.7,150.0,22.904999999999998,1.3599302961121025
+chat_short,Short chat answer,Laos,LAO,2024,232.1,0.34,0.078914,-1.102845942501827
+image_generation,Generate one image,Laos,LAO,2024,232.1,1.223,0.2838583,-0.5468984025077969
+video_generation,Generate one short video,Laos,LAO,2024,232.1,123.7,28.71077,1.4580448400850383
+agentic_task,One task delegated to an AI agent,Laos,LAO,2024,232.1,150.0,34.815,1.5417663995115989
+chat_short,Short chat answer,Latvia,LVA,2025,138.8,0.34,0.047192000000000005,-1.3261316168389088
+image_generation,Generate one image,Latvia,LVA,2025,138.8,1.223,0.16975240000000003,-0.7701840768448783
+video_generation,Generate one short video,Latvia,LVA,2025,138.8,123.7,17.16956,1.2347591657479569
+agentic_task,One task delegated to an AI agent,Latvia,LVA,2025,138.8,150.0,20.82,1.3184807251745174
+chat_short,Short chat answer,Lebanon,LBN,2024,389.5,0.34,0.13243000000000002,-0.8780136209491616
+image_generation,Generate one image,Lebanon,LBN,2024,389.5,1.223,0.4763585000000001,-0.32206608095513123
+video_generation,Generate one short video,Lebanon,LBN,2024,389.5,123.7,48.18115,1.6828771616377038
+agentic_task,One task delegated to an AI agent,Lebanon,LBN,2024,389.5,150.0,58.425,1.7665987210642644
+chat_short,Short chat answer,Lesotho,LSO,2022,20.8,0.34,0.007072000000000001,-2.150457747994983
+image_generation,Generate one image,Lesotho,LSO,2022,20.8,1.223,0.025438400000000003,-1.594510208000953
+video_generation,Generate one short video,Lesotho,LSO,2022,20.8,123.7,2.57296,0.41043303459188224
+agentic_task,One task delegated to an AI agent,Lesotho,LSO,2022,20.8,150.0,3.12,0.4941545940184428
+chat_short,Short chat answer,Liberia,LBR,2024,315.8,0.34,0.10737200000000001,-0.9691089572854694
+image_generation,Generate one image,Liberia,LBR,2024,315.8,1.223,0.38622340000000005,-0.41316141729143907
+video_generation,Generate one short video,Liberia,LBR,2024,315.8,123.7,39.064460000000004,1.5917818253013962
+agentic_task,One task delegated to an AI agent,Liberia,LBR,2024,315.8,150.0,47.37,1.6755033847279566
+chat_short,Short chat answer,Libya,LBY,2024,826.8,0.34,0.28111200000000003,-0.5511206150024941
+image_generation,Generate one image,Libya,LBY,2024,826.8,1.223,1.0111764,0.004826924991536143
+video_generation,Generate one short video,Libya,LBY,2024,826.8,123.7,102.27516,2.0097701675843713
+agentic_task,One task delegated to an AI agent,Libya,LBY,2024,826.8,150.0,124.01999999999998,2.0934917270109317
+chat_short,Short chat answer,Lithuania,LTU,2025,138.4,0.34,0.04705600000000001,-1.3273849928370058
+image_generation,Generate one image,Lithuania,LTU,2025,138.4,1.223,0.16926320000000003,-0.7714374528429755
+video_generation,Generate one short video,Lithuania,LTU,2025,138.4,123.7,17.12008,1.2335057897498596
+agentic_task,One task delegated to an AI agent,Lithuania,LTU,2025,138.4,150.0,20.76,1.3172273491764201
+chat_short,Short chat answer,Luxembourg,LUX,2025,123.4,0.34,0.04195600000000001,-1.3772059232605218
+image_generation,Generate one image,Luxembourg,LUX,2025,123.4,1.223,0.15091820000000003,-0.8212583832664916
+video_generation,Generate one short video,Luxembourg,LUX,2025,123.4,123.7,15.26458,1.1836848593263436
+agentic_task,One task delegated to an AI agent,Luxembourg,LUX,2025,123.4,150.0,18.51,1.2674064187529042
+chat_short,Short chat answer,Macao,MAC,2024,474.4,0.34,0.161296,-0.7923764026015387
+image_generation,Generate one image,Macao,MAC,2024,474.4,1.223,0.5801912,-0.23642886260750834
+video_generation,Generate one short video,Macao,MAC,2024,474.4,123.7,58.683279999999996,1.768514379985327
+agentic_task,One task delegated to an AI agent,Macao,MAC,2024,474.4,150.0,71.16,1.8522359394118875
+chat_short,Short chat answer,Madagascar,MDG,2024,432.1,0.34,0.14691400000000002,-0.8329368166465148
+image_generation,Generate one image,Madagascar,MDG,2024,432.1,1.223,0.5284583,-0.27698927665248435
+video_generation,Generate one short video,Madagascar,MDG,2024,432.1,123.7,53.450770000000006,1.7279539659403509
+agentic_task,One task delegated to an AI agent,Madagascar,MDG,2024,432.1,150.0,64.815,1.8116755253669115
+chat_short,Short chat answer,Malawi,MWI,2024,54.6,0.34,0.018564,-1.7313284402530076
+image_generation,Generate one image,Malawi,MWI,2024,54.6,1.223,0.06677580000000001,-1.1753809002589772
+video_generation,Generate one short video,Malawi,MWI,2024,54.6,123.7,6.754020000000001,0.829562342333858
+agentic_task,One task delegated to an AI agent,Malawi,MWI,2024,54.6,150.0,8.19,0.9132839017604184
+chat_short,Short chat answer,Malaysia,MYS,2025,602.0,0.34,0.20468000000000003,-0.6889245916999203
+image_generation,Generate one image,Malaysia,MYS,2025,602.0,1.223,0.7362460000000001,-0.13297705170588994
+video_generation,Generate one short video,Malaysia,MYS,2025,602.0,123.7,74.4674,1.8719661908869452
+agentic_task,One task delegated to an AI agent,Malaysia,MYS,2025,602.0,150.0,90.3,1.9556877503135057
+chat_short,Short chat answer,Maldives,MDV,2024,611.8,0.34,0.208012,-0.681911610309085
+image_generation,Generate one image,Maldives,MDV,2024,611.8,1.223,0.7482314,-0.1259640703150547
+video_generation,Generate one short video,Maldives,MDV,2024,611.8,123.7,75.67966,1.8789791722777804
+agentic_task,One task delegated to an AI agent,Maldives,MDV,2024,611.8,150.0,91.77,1.962700731704341
+chat_short,Short chat answer,Mali,MLI,2024,538.6,0.34,0.183124,-0.7372547338822533
+image_generation,Generate one image,Mali,MLI,2024,538.6,1.223,0.6587078000000001,-0.18130719388822286
+video_generation,Generate one short video,Mali,MLI,2024,538.6,123.7,66.62482,1.8236360487046124
+agentic_task,One task delegated to an AI agent,Mali,MLI,2024,538.6,150.0,80.79,1.907357608131173
+chat_short,Short chat answer,Malta,MLT,2025,484.0,0.34,0.16456,-0.7836757213133324
+image_generation,Generate one image,Malta,MLT,2025,484.0,1.223,0.591932,-0.22772818131930203
+video_generation,Generate one short video,Malta,MLT,2025,484.0,123.7,59.8708,1.7772150612735331
+agentic_task,One task delegated to an AI agent,Malta,MLT,2025,484.0,150.0,72.6,1.8609366207000937
+chat_short,Short chat answer,Martinique,MTQ,2023,529.8,0.34,0.180132,-0.7444091289965327
+image_generation,Generate one image,Martinique,MTQ,2023,529.8,1.223,0.6479454,-0.18846158900250232
+video_generation,Generate one short video,Martinique,MTQ,2023,529.8,123.7,65.53626,1.8164816535903328
+agentic_task,One task delegated to an AI agent,Martinique,MTQ,2023,529.8,150.0,79.46999999999998,1.9002032130168933
+chat_short,Short chat answer,Mauritania,MRT,2024,512.1,0.34,0.17411400000000002,-0.7591663071233488
+image_generation,Generate one image,Mauritania,MRT,2024,512.1,1.223,0.6262983000000001,-0.20321876712931844
+video_generation,Generate one short video,Mauritania,MRT,2024,512.1,123.7,63.34677000000001,1.8017244754635167
+agentic_task,One task delegated to an AI agent,Mauritania,MRT,2024,512.1,150.0,76.815,1.8854460348900772
+chat_short,Short chat answer,Mauritius,MUS,2024,642.2,0.34,0.21834800000000004,-0.6608507817272611
+image_generation,Generate one image,Mauritius,MUS,2024,642.2,1.223,0.7854106000000002,-0.10490324173323073
+video_generation,Generate one short video,Mauritius,MUS,2024,642.2,123.7,79.44014000000001,1.9000400008596043
+agentic_task,One task delegated to an AI agent,Mauritius,MUS,2024,642.2,150.0,96.33,1.983761560286165
+chat_short,Short chat answer,Mexico,MEX,2025,474.0,0.34,0.16116000000000003,-0.7927427412836597
+image_generation,Generate one image,Mexico,MEX,2025,474.0,1.223,0.579702,-0.23679520128962941
+video_generation,Generate one short video,Mexico,MEX,2025,474.0,123.7,58.6338,1.7681480413032058
+agentic_task,One task delegated to an AI agent,Mexico,MEX,2025,474.0,150.0,71.1,1.8518696007297664
+chat_short,Short chat answer,Moldova,MDA,2025,633.1,0.34,0.21525400000000003,-0.6670487694362737
+image_generation,Generate one image,Moldova,MDA,2025,633.1,1.223,0.7742813000000001,-0.11110122944224339
+video_generation,Generate one short video,Moldova,MDA,2025,633.1,123.7,78.31447,1.8938420131505918
+agentic_task,One task delegated to an AI agent,Moldova,MDA,2025,633.1,150.0,94.965,1.9775635725771523
+chat_short,Short chat answer,Mongolia,MNG,2025,816.3,0.34,0.277542,-0.5566712864583248
+image_generation,Generate one image,Mongolia,MNG,2025,816.3,1.223,0.9983349,-0.0007237464642943953
+video_generation,Generate one short video,Mongolia,MNG,2025,816.3,123.7,100.97631,2.004219496128541
+agentic_task,One task delegated to an AI agent,Mongolia,MNG,2025,816.3,150.0,122.445,2.0879410555551012
+chat_short,Short chat answer,Montenegro,MNE,2025,264.2,0.34,0.089828,-1.0465882696792366
+image_generation,Generate one image,Montenegro,MNE,2025,264.2,1.223,0.32311660000000003,-0.4906407296852061
+video_generation,Generate one short video,Montenegro,MNE,2025,264.2,123.7,32.68154,1.514302512907629
+agentic_task,One task delegated to an AI agent,Montenegro,MNE,2025,264.2,150.0,39.629999999999995,1.5980240723341896
+chat_short,Short chat answer,Montserrat,MSR,2024,1000.0,0.34,0.34,-0.46852108295774486
+image_generation,Generate one image,Montserrat,MSR,2024,1000.0,1.223,1.223,0.08742645703628549
+video_generation,Generate one short video,Montserrat,MSR,2024,1000.0,123.7,123.7,2.0923696996291206
+agentic_task,One task delegated to an AI agent,Montserrat,MSR,2024,1000.0,150.0,150.0,2.1760912590556813
+chat_short,Short chat answer,Morocco,MAR,2025,596.4,0.34,0.202776,-0.6929834481767879
+image_generation,Generate one image,Morocco,MAR,2025,596.4,1.223,0.7293972000000001,-0.13703590818275754
+video_generation,Generate one short video,Morocco,MAR,2025,596.4,123.7,73.77468,1.8679073344100776
+agentic_task,One task delegated to an AI agent,Morocco,MAR,2025,596.4,150.0,89.46,1.9516288938366382
+chat_short,Short chat answer,Mozambique,MOZ,2024,129.4,0.34,0.04399600000000001,-1.3565868066250633
+image_generation,Generate one image,Mozambique,MOZ,2024,129.4,1.223,0.1582562,-0.8006392666310329
+video_generation,Generate one short video,Mozambique,MOZ,2024,129.4,123.7,16.006780000000003,1.2043039759618024
+agentic_task,One task delegated to an AI agent,Mozambique,MOZ,2024,129.4,150.0,19.41,1.2880255353883627
+chat_short,Short chat answer,Myanmar,MMR,2024,503.0,0.34,0.17102,-0.7669530979018175
+image_generation,Generate one image,Myanmar,MMR,2024,503.0,1.223,0.6151690000000001,-0.21100555790778708
+video_generation,Generate one short video,Myanmar,MMR,2024,503.0,123.7,62.2211,1.793937684685048
+agentic_task,One task delegated to an AI agent,Myanmar,MMR,2024,503.0,150.0,75.45,1.8776592441116087
+chat_short,Short chat answer,Namibia,NAM,2024,48.8,0.34,0.016592,-1.7801012609550342
+image_generation,Generate one image,Namibia,NAM,2024,48.8,1.223,0.059682400000000004,-1.2241537209610038
+video_generation,Generate one short video,Namibia,NAM,2024,48.8,123.7,6.03656,0.7807895216318312
+agentic_task,One task delegated to an AI agent,Namibia,NAM,2024,48.8,150.0,7.319999999999999,0.8645110810583918
+chat_short,Short chat answer,Nauru,NRU,2024,600.0,0.34,0.20400000000000001,-0.6903698325741012
+image_generation,Generate one image,Nauru,NRU,2024,600.0,1.223,0.7338000000000001,-0.13442229258007082
+video_generation,Generate one short video,Nauru,NRU,2024,600.0,123.7,74.22,1.8705209500127642
+agentic_task,One task delegated to an AI agent,Nauru,NRU,2024,600.0,150.0,90.0,1.9542425094393248
+chat_short,Short chat answer,Nepal,NPL,2024,24.3,0.34,0.008262,-2.0829148093594325
+image_generation,Generate one image,Nepal,NPL,2024,24.3,1.223,0.029718900000000003,-1.5269672693654024
+video_generation,Generate one short video,Nepal,NPL,2024,24.3,123.7,3.00591,0.47797597322743285
+agentic_task,One task delegated to an AI agent,Nepal,NPL,2024,24.3,150.0,3.645,0.5616975326539935
+chat_short,Short chat answer,Netherlands,NLD,2025,253.6,0.34,0.08622400000000001,-1.0643718337480497
+image_generation,Generate one image,Netherlands,NLD,2025,253.6,1.223,0.3101528,-0.5084242937540194
+video_generation,Generate one short video,Netherlands,NLD,2025,253.6,123.7,31.37032,1.4965189488388158
+agentic_task,One task delegated to an AI agent,Netherlands,NLD,2025,253.6,150.0,38.04,1.5802405082653763
+chat_short,Short chat answer,New Caledonia,NCL,2024,560.9,0.34,0.19070600000000001,-0.7196356429482281
+image_generation,Generate one image,New Caledonia,NCL,2024,560.9,1.223,0.6859807,-0.16368810295419783
+video_generation,Generate one short video,New Caledonia,NCL,2024,560.9,123.7,69.38333,1.8412551396386374
+agentic_task,One task delegated to an AI agent,New Caledonia,NCL,2024,560.9,150.0,84.13499999999999,1.924976699065198
+chat_short,Short chat answer,New Zealand,NZL,2025,92.8,0.34,0.031552000000000004,-1.5009731067388827
+image_generation,Generate one image,New Zealand,NZL,2025,92.8,1.223,0.11349440000000001,-0.9450255667448524
+video_generation,Generate one short video,New Zealand,NZL,2025,92.8,123.7,11.47936,1.0599176758479827
+agentic_task,One task delegated to an AI agent,New Zealand,NZL,2025,92.8,150.0,13.92,1.1436392352745433
+chat_short,Short chat answer,Nicaragua,NIC,2024,300.9,0.34,0.102306,-0.9900988952176644
+image_generation,Generate one image,Nicaragua,NIC,2024,300.9,1.223,0.3680007,-0.43415135522363396
+video_generation,Generate one short video,Nicaragua,NIC,2024,300.9,123.7,37.22133,1.5707918873692013
+agentic_task,One task delegated to an AI agent,Nicaragua,NIC,2024,300.9,150.0,45.135,1.6545134467957618
+chat_short,Short chat answer,Niger,NER,2024,673.7,0.34,0.22905800000000004,-0.6400545356050664
+image_generation,Generate one image,Niger,NER,2024,673.7,1.223,0.8239351000000001,-0.08410699561103613
+video_generation,Generate one short video,Niger,NER,2024,673.7,123.7,83.33669,1.920836246981799
+agentic_task,One task delegated to an AI agent,Niger,NER,2024,673.7,150.0,101.055,2.00455780640836
+chat_short,Short chat answer,Nigeria,NGA,2025,455.7,0.34,0.15493800000000002,-0.809842054375296
+image_generation,Generate one image,Nigeria,NGA,2025,455.7,1.223,0.5573211,-0.25389451438126576
+video_generation,Generate one short video,Nigeria,NGA,2025,455.7,123.7,56.37009,1.7510487282115694
+agentic_task,One task delegated to an AI agent,Nigeria,NGA,2025,455.7,150.0,68.35499999999999,1.83477028763813
+chat_short,Short chat answer,North Korea,PRK,2024,340.6,0.34,0.11580400000000002,-0.9362764393311626
+image_generation,Generate one image,North Korea,PRK,2024,340.6,1.223,0.4165538000000001,-0.3803288993371322
+video_generation,Generate one short video,North Korea,PRK,2024,340.6,123.7,42.132220000000004,1.624614343255703
+agentic_task,One task delegated to an AI agent,North Korea,PRK,2024,340.6,150.0,51.09,1.7083359026822635
+chat_short,Short chat answer,North Macedonia,MKD,2025,441.4,0.34,0.15007600000000001,-0.8236887541321085
+image_generation,Generate one image,North Macedonia,MKD,2025,441.4,1.223,0.5398322,-0.26774121413807833
+video_generation,Generate one short video,North Macedonia,MKD,2025,441.4,123.7,54.60118,1.737202028454757
+agentic_task,One task delegated to an AI agent,North Macedonia,MKD,2025,441.4,150.0,66.21,1.8209235878813175
+chat_short,Short chat answer,Norway,NOR,2025,28.1,0.34,0.009554000000000002,-2.019814763052665
+image_generation,Generate one image,Norway,NOR,2025,28.1,1.223,0.0343663,-1.4638672230586347
+video_generation,Generate one short video,Norway,NOR,2025,28.1,123.7,3.4759700000000002,0.5410760195342006
+agentic_task,One task delegated to an AI agent,Norway,NOR,2025,28.1,150.0,4.215,0.6247975789607612
+chat_short,Short chat answer,Oman,OMN,2025,544.5,0.34,0.18513000000000002,-0.7325231988659511
+image_generation,Generate one image,Oman,OMN,2025,544.5,1.223,0.6659235000000001,-0.1765756588719207
+video_generation,Generate one short video,Oman,OMN,2025,544.5,123.7,67.35465,1.8283675837209143
+agentic_task,One task delegated to an AI agent,Oman,OMN,2025,544.5,150.0,81.675,1.912089143147475
+chat_short,Short chat answer,Pakistan,PAK,2025,346.6,0.34,0.11784400000000002,-0.9286925245798466
+image_generation,Generate one image,Pakistan,PAK,2025,346.6,1.223,0.4238918000000001,-0.37274498458581623
+video_generation,Generate one short video,Pakistan,PAK,2025,346.6,123.7,42.87442000000001,1.632198258007019
+agentic_task,One task delegated to an AI agent,Pakistan,PAK,2025,346.6,150.0,51.99,1.7159198174335795
+chat_short,Short chat answer,Palestine,PSE,2024,414.1,0.34,0.14079400000000003,-0.8514158524553668
+image_generation,Generate one image,Palestine,PSE,2024,414.1,1.223,0.5064443000000001,-0.2954683124613364
+video_generation,Generate one short video,Palestine,PSE,2024,414.1,123.7,51.22417000000001,1.7094749301314989
+agentic_task,One task delegated to an AI agent,Palestine,PSE,2024,414.1,150.0,62.115,1.7931964895580594
+chat_short,Short chat answer,Panama,PAN,2024,221.2,0.34,0.075208,-1.1237359603250843
+image_generation,Generate one image,Panama,PAN,2024,221.2,1.223,0.27052760000000003,-0.5677884203310538
+video_generation,Generate one short video,Panama,PAN,2024,221.2,123.7,27.36244,1.4371548222617814
+agentic_task,One task delegated to an AI agent,Panama,PAN,2024,221.2,150.0,33.18,1.520876381688342
+chat_short,Short chat answer,Papua New Guinea,PNG,2024,513.7,0.34,0.17465800000000004,-0.7578115172334076
+image_generation,Generate one image,Papua New Guinea,PNG,2024,513.7,1.223,0.6282551000000001,-0.2018639772393773
+video_generation,Generate one short video,Papua New Guinea,PNG,2024,513.7,123.7,63.54469000000001,1.803079265353458
+agentic_task,One task delegated to an AI agent,Papua New Guinea,PNG,2024,513.7,150.0,77.055,1.8868008247800185
+chat_short,Short chat answer,Paraguay,PRY,2025,24.7,0.34,0.008398000000000001,-2.0758241296980793
+image_generation,Generate one image,Paraguay,PRY,2025,24.7,1.223,0.0302081,-1.5198765897040487
+video_generation,Generate one short video,Paraguay,PRY,2025,24.7,123.7,3.05539,0.48506665288878636
+agentic_task,One task delegated to an AI agent,Paraguay,PRY,2025,24.7,150.0,3.7049999999999996,0.5687882123153469
+chat_short,Short chat answer,Peru,PER,2025,238.2,0.34,0.080988,-1.091579325810986
+image_generation,Generate one image,Peru,PER,2025,238.2,1.223,0.29131860000000004,-0.5356317858169558
+video_generation,Generate one short video,Peru,PER,2025,238.2,123.7,29.46534,1.4693114567758794
+agentic_task,One task delegated to an AI agent,Peru,PER,2025,238.2,150.0,35.73,1.55303301620244
+chat_short,Short chat answer,Philippines,PHL,2025,588.3,0.34,0.200022,-0.6989222345702983
+image_generation,Generate one image,Philippines,PHL,2025,588.3,1.223,0.7194909,-0.14297469457626802
+video_generation,Generate one short video,Philippines,PHL,2025,588.3,123.7,72.77271,1.861968548016567
+agentic_task,One task delegated to an AI agent,Philippines,PHL,2025,588.3,150.0,88.24499999999999,1.9456901074431276
+chat_short,Short chat answer,Poland,POL,2025,588.6,0.34,0.20012400000000002,-0.6987008251941527
+image_generation,Generate one image,Poland,POL,2025,588.6,1.223,0.7198578000000001,-0.14275328520012232
+video_generation,Generate one short video,Poland,POL,2025,588.6,123.7,72.80982,1.8621899573927128
+agentic_task,One task delegated to an AI agent,Poland,POL,2025,588.6,150.0,88.29,1.9459115168192733
+chat_short,Short chat answer,Portugal,PRT,2025,127.9,0.34,0.043486000000000004,-1.361650538479091
+image_generation,Generate one image,Portugal,PRT,2025,127.9,1.223,0.15642170000000002,-0.8057029984850606
+video_generation,Generate one short video,Portugal,PRT,2025,127.9,123.7,15.821230000000002,1.1992402441077745
+agentic_task,One task delegated to an AI agent,Portugal,PRT,2025,127.9,150.0,19.185,1.282961803534335
+chat_short,Short chat answer,Puerto Rico,PRI,2025,654.7,0.34,0.22259800000000002,-0.6524787420357482
+image_generation,Generate one image,Puerto Rico,PRI,2025,654.7,1.223,0.8006981000000002,-0.09653120204171782
+video_generation,Generate one short video,Puerto Rico,PRI,2025,654.7,123.7,80.98639000000001,1.9084120405511174
+agentic_task,One task delegated to an AI agent,Puerto Rico,PRI,2025,654.7,150.0,98.205,1.992133599977678
+chat_short,Short chat answer,Qatar,QAT,2025,581.5,0.34,0.19771000000000002,-0.7039713638932776
+image_generation,Generate one image,Qatar,QAT,2025,581.5,1.223,0.7111745,-0.1480238238992473
+video_generation,Generate one short video,Qatar,QAT,2025,581.5,123.7,71.93155,1.8569194186935878
+agentic_task,One task delegated to an AI agent,Qatar,QAT,2025,581.5,150.0,87.225,1.9406409781201484
+chat_short,Short chat answer,Reunion,REU,2023,394.1,0.34,0.13399400000000003,-0.8729146480921417
+image_generation,Generate one image,Reunion,REU,2023,394.1,1.223,0.4819843000000001,-0.3169671080981114
+video_generation,Generate one short video,Reunion,REU,2023,394.1,123.7,48.750170000000004,1.6879761344947237
+agentic_task,One task delegated to an AI agent,Reunion,REU,2023,394.1,150.0,59.115,1.7716976939212843
+chat_short,Short chat answer,Romania,ROU,2025,250.8,0.34,0.08527200000000001,-1.069193550799066
+image_generation,Generate one image,Romania,ROU,2025,250.8,1.223,0.30672840000000007,-0.5132460108050356
+video_generation,Generate one short video,Romania,ROU,2025,250.8,123.7,31.023960000000002,1.4916972317877994
+agentic_task,One task delegated to an AI agent,Romania,ROU,2025,250.8,150.0,37.62,1.57541879121436
+chat_short,Short chat answer,Russia,RUS,2025,449.7,0.34,0.152898,-0.8155981953898029
+image_generation,Generate one image,Russia,RUS,2025,449.7,1.223,0.5499831000000001,-0.2596506553957726
+video_generation,Generate one short video,Russia,RUS,2025,449.7,123.7,55.62789,1.7452925871970626
+agentic_task,One task delegated to an AI agent,Russia,RUS,2025,449.7,150.0,67.455,1.8290141466236232
+chat_short,Short chat answer,Rwanda,RWA,2024,354.0,0.34,0.12036000000000001,-0.919517820931957
+image_generation,Generate one image,Rwanda,RWA,2024,354.0,1.223,0.43294200000000005,-0.36357028093792665
+video_generation,Generate one short video,Rwanda,RWA,2024,354.0,123.7,43.7898,1.6413729616549084
+agentic_task,One task delegated to an AI agent,Rwanda,RWA,2024,354.0,150.0,53.1,1.725094521081469
+chat_short,Short chat answer,Saint Helena,SHN,2023,1000.0,0.34,0.34,-0.46852108295774486
+image_generation,Generate one image,Saint Helena,SHN,2023,1000.0,1.223,1.223,0.08742645703628549
+video_generation,Generate one short video,Saint Helena,SHN,2023,1000.0,123.7,123.7,2.0923696996291206
+agentic_task,One task delegated to an AI agent,Saint Helena,SHN,2023,1000.0,150.0,150.0,2.1760912590556813
+chat_short,Short chat answer,Saint Kitts and Nevis,KNA,2024,608.7,0.34,0.20695800000000003,-0.6841177812047364
+image_generation,Generate one image,Saint Kitts and Nevis,KNA,2024,608.7,1.223,0.7444401000000002,-0.128170241210706
+video_generation,Generate one short video,Saint Kitts and Nevis,KNA,2024,608.7,123.7,75.29619000000001,1.876773001382129
+agentic_task,One task delegated to an AI agent,Saint Kitts and Nevis,KNA,2024,608.7,150.0,91.305,1.9604945608086897
+chat_short,Short chat answer,Saint Lucia,LCA,2024,650.0,0.34,0.22100000000000003,-0.6556077263148893
+image_generation,Generate one image,Saint Lucia,LCA,2024,650.0,1.223,0.79495,-0.09966018632085893
+video_generation,Generate one short video,Saint Lucia,LCA,2024,650.0,123.7,80.405,1.9052830562719762
+agentic_task,One task delegated to an AI agent,Saint Lucia,LCA,2024,650.0,150.0,97.5,1.9890046156985368
+chat_short,Short chat answer,Saint Pierre and Miquelon,SPM,2023,600.0,0.34,0.20400000000000001,-0.6903698325741012
+image_generation,Generate one image,Saint Pierre and Miquelon,SPM,2023,600.0,1.223,0.7338000000000001,-0.13442229258007082
+video_generation,Generate one short video,Saint Pierre and Miquelon,SPM,2023,600.0,123.7,74.22,1.8705209500127642
+agentic_task,One task delegated to an AI agent,Saint Pierre and Miquelon,SPM,2023,600.0,150.0,90.0,1.9542425094393248
+chat_short,Short chat answer,Saint Vincent and the Grenadines,VCT,2024,600.0,0.34,0.20400000000000001,-0.6903698325741012
+image_generation,Generate one image,Saint Vincent and the Grenadines,VCT,2024,600.0,1.223,0.7338000000000001,-0.13442229258007082
+video_generation,Generate one short video,Saint Vincent and the Grenadines,VCT,2024,600.0,123.7,74.22,1.8705209500127642
+agentic_task,One task delegated to an AI agent,Saint Vincent and the Grenadines,VCT,2024,600.0,150.0,90.0,1.9542425094393248
+chat_short,Short chat answer,Samoa,WSM,2024,375.0,0.34,0.1275,-0.894489815230026
+image_generation,Generate one image,Samoa,WSM,2024,375.0,1.223,0.45862500000000006,-0.3385422752359956
+video_generation,Generate one short video,Samoa,WSM,2024,375.0,123.7,46.3875,1.6664009673568394
+agentic_task,One task delegated to an AI agent,Samoa,WSM,2024,375.0,150.0,56.25,1.7501225267834002
+chat_short,Short chat answer,Sao Tome and Principe,STP,2023,555.6,0.34,0.18890400000000002,-0.7237588458921669
+image_generation,Generate one image,Sao Tome and Principe,STP,2023,555.6,1.223,0.6794988000000001,-0.1678113058981365
+video_generation,Generate one short video,Sao Tome and Principe,STP,2023,555.6,123.7,68.72772,1.8371319366946985
+agentic_task,One task delegated to an AI agent,Sao Tome and Principe,STP,2023,555.6,150.0,83.34,1.9208534961212593
+chat_short,Short chat answer,Saudi Arabia,SAU,2024,692.0,0.34,0.23528000000000002,-0.6284149885009871
+image_generation,Generate one image,Saudi Arabia,SAU,2024,692.0,1.223,0.8463160000000001,-0.0724674485069567
+video_generation,Generate one short video,Saudi Arabia,SAU,2024,692.0,123.7,85.60040000000001,1.9324757940858786
+agentic_task,One task delegated to an AI agent,Saudi Arabia,SAU,2024,692.0,150.0,103.8,2.016197353512439
+chat_short,Short chat answer,Senegal,SEN,2024,540.0,0.34,0.1836,-0.7361273231347764
+image_generation,Generate one image,Senegal,SEN,2024,540.0,1.223,0.6604200000000001,-0.18017978314074595
+video_generation,Generate one short video,Senegal,SEN,2024,540.0,123.7,66.798,1.8247634594520892
+agentic_task,One task delegated to an AI agent,Senegal,SEN,2024,540.0,150.0,81.0,1.9084850188786497
+chat_short,Short chat answer,Serbia,SRB,2025,695.8,0.34,0.236572,-0.6260366585461747
+image_generation,Generate one image,Serbia,SRB,2025,695.8,1.223,0.8509634,-0.07008911855214438
+video_generation,Generate one short video,Serbia,SRB,2025,695.8,123.7,86.07046,1.9348541240406907
+agentic_task,One task delegated to an AI agent,Serbia,SRB,2025,695.8,150.0,104.36999999999999,2.0185756834672515
+chat_short,Short chat answer,Seychelles,SYC,2024,555.6,0.34,0.18890400000000002,-0.7237588458921669
+image_generation,Generate one image,Seychelles,SYC,2024,555.6,1.223,0.6794988000000001,-0.1678113058981365
+video_generation,Generate one short video,Seychelles,SYC,2024,555.6,123.7,68.72772,1.8371319366946985
+agentic_task,One task delegated to an AI agent,Seychelles,SYC,2024,555.6,150.0,83.34,1.9208534961212593
+chat_short,Short chat answer,Sierra Leone,SLE,2024,47.6,0.34,0.016184,-1.7909141302372518
+image_generation,Generate one image,Sierra Leone,SLE,2024,47.6,1.223,0.05821480000000001,-1.2349665902432212
+video_generation,Generate one short video,Sierra Leone,SLE,2024,47.6,123.7,5.888120000000001,0.7699766523496139
+agentic_task,One task delegated to an AI agent,Sierra Leone,SLE,2024,47.6,150.0,7.14,0.8536982117761743
+chat_short,Short chat answer,Singapore,SGP,2025,497.1,0.34,0.16901400000000003,-0.7720773198187456
+image_generation,Generate one image,Singapore,SGP,2025,497.1,1.223,0.6079533000000001,-0.21612977982471526
+video_generation,Generate one short video,Singapore,SGP,2025,497.1,123.7,61.49127000000001,1.78881346276812
+agentic_task,One task delegated to an AI agent,Singapore,SGP,2025,497.1,150.0,74.565,1.8725350221946804
+chat_short,Short chat answer,Slovakia,SVK,2025,94.8,0.34,0.032232000000000004,-1.4917127456196786
+image_generation,Generate one image,Slovakia,SVK,2025,94.8,1.223,0.11594040000000001,-0.9357652056256482
+video_generation,Generate one short video,Slovakia,SVK,2025,94.8,123.7,11.72676,1.069178036967187
+agentic_task,One task delegated to an AI agent,Slovakia,SVK,2025,94.8,150.0,14.219999999999999,1.1528995963937474
+chat_short,Short chat answer,Slovenia,SVN,2025,183.3,0.34,0.06232200000000001,-1.2053586179955282
+image_generation,Generate one image,Slovenia,SVN,2025,183.3,1.223,0.22417590000000004,-0.6494110780014978
+video_generation,Generate one short video,Slovenia,SVN,2025,183.3,123.7,22.674210000000002,1.3555321645913374
+agentic_task,One task delegated to an AI agent,Slovenia,SVN,2025,183.3,150.0,27.495,1.439253724017898
+chat_short,Short chat answer,Solomon Islands,SLB,2024,636.4,0.34,0.216376,-0.664790911983201
+image_generation,Generate one image,Solomon Islands,SLB,2024,636.4,1.223,0.7783172,-0.1088433719891706
+video_generation,Generate one short video,Solomon Islands,SLB,2024,636.4,123.7,78.72268,1.8960998706036645
+agentic_task,One task delegated to an AI agent,Solomon Islands,SLB,2024,636.4,150.0,95.46,1.979821430030225
+chat_short,Short chat answer,Somalia,SOM,2024,511.6,0.34,0.17394400000000002,-0.7595905471511285
+image_generation,Generate one image,Somalia,SOM,2024,511.6,1.223,0.6256868000000001,-0.20364300715709815
+video_generation,Generate one short video,Somalia,SOM,2024,511.6,123.7,63.28492000000001,1.801300235435737
+agentic_task,One task delegated to an AI agent,Somalia,SOM,2024,511.6,150.0,76.74,1.8850217948622976
+chat_short,Short chat answer,South Africa,ZAF,2025,699.3,0.34,0.237762,-0.6238575547175057
+image_generation,Generate one image,South Africa,ZAF,2025,699.3,1.223,0.8552439000000001,-0.06791001472347537
+video_generation,Generate one short video,South Africa,ZAF,2025,699.3,123.7,86.50341,1.9370332278693598
+agentic_task,One task delegated to an AI agent,South Africa,ZAF,2025,699.3,150.0,104.895,2.02075478729592
+chat_short,Short chat answer,South Korea,KOR,2025,417.1,0.34,0.14181400000000002,-0.8482808931119135
+image_generation,Generate one image,South Korea,KOR,2025,417.1,1.223,0.5101133000000001,-0.29233335311788305
+video_generation,Generate one short video,South Korea,KOR,2025,417.1,123.7,51.595270000000006,1.712609889474952
+agentic_task,One task delegated to an AI agent,South Korea,KOR,2025,417.1,150.0,62.565,1.7963314489015128
+chat_short,Short chat answer,South Sudan,SSD,2024,642.9,0.34,0.218586,-0.6603776571962537
+image_generation,Generate one image,South Sudan,SSD,2024,642.9,1.223,0.7862667000000001,-0.10443011720222338
+video_generation,Generate one short video,South Sudan,SSD,2024,642.9,123.7,79.52673,1.9005131253906118
+agentic_task,One task delegated to an AI agent,South Sudan,SSD,2024,642.9,150.0,96.43499999999999,1.9842346848171724
+chat_short,Short chat answer,Spain,ESP,2025,153.6,0.34,0.052224,-1.2821298672622516
+image_generation,Generate one image,Spain,ESP,2025,153.6,1.223,0.18785280000000001,-0.7261823272682213
+video_generation,Generate one short video,Spain,ESP,2025,153.6,123.7,19.00032,1.2787609153246138
+agentic_task,One task delegated to an AI agent,Spain,ESP,2025,153.6,150.0,23.04,1.3624824747511743
+chat_short,Short chat answer,Sri Lanka,LKA,2025,329.3,0.34,0.111962,-0.9509293522458371
+image_generation,Generate one image,Sri Lanka,LKA,2025,329.3,1.223,0.40273390000000003,-0.39498181225180673
+video_generation,Generate one short video,Sri Lanka,LKA,2025,329.3,123.7,40.734410000000004,1.6099614303410286
+agentic_task,One task delegated to an AI agent,Sri Lanka,LKA,2025,329.3,150.0,49.395,1.6936829897675891
+chat_short,Short chat answer,Sudan,SDN,2024,153.7,0.34,0.052258,-1.2818472154579998
+image_generation,Generate one image,Sudan,SDN,2024,153.7,1.223,0.1879751,-0.7258996754639694
+video_generation,Generate one short video,Sudan,SDN,2024,153.7,123.7,19.01269,1.2790435671288658
+agentic_task,One task delegated to an AI agent,Sudan,SDN,2024,153.7,150.0,23.054999999999996,1.3627651265554264
+chat_short,Short chat answer,Suriname,SUR,2024,321.8,0.34,0.10941200000000001,-0.9609350431947341
+image_generation,Generate one image,Suriname,SUR,2024,321.8,1.223,0.39356140000000006,-0.4049875032007037
+video_generation,Generate one short video,Suriname,SUR,2024,321.8,123.7,39.80666,1.5999557393921313
+agentic_task,One task delegated to an AI agent,Suriname,SUR,2024,321.8,150.0,48.27,1.6836772988186919
+chat_short,Short chat answer,Sweden,SWE,2025,35.3,0.34,0.012002,-1.9207463775699223
+image_generation,Generate one image,Sweden,SWE,2025,35.3,1.223,0.0431719,-1.364798837575892
+video_generation,Generate one short video,Sweden,SWE,2025,35.3,123.7,4.36661,0.6401444050169431
+agentic_task,One task delegated to an AI agent,Sweden,SWE,2025,35.3,150.0,5.294999999999999,0.7238659644435037
+chat_short,Short chat answer,Switzerland,CHE,2025,39.2,0.34,0.013328000000000001,-1.8752350159372875
+image_generation,Generate one image,Switzerland,CHE,2025,39.2,1.223,0.04794160000000001,-1.3192874759432571
+video_generation,Generate one short video,Switzerland,CHE,2025,39.2,123.7,4.8490400000000005,0.685655766649578
+agentic_task,One task delegated to an AI agent,Switzerland,CHE,2025,39.2,150.0,5.88,0.7693773260761385
+chat_short,Short chat answer,Syria,SYR,2024,706.2,0.34,0.24010800000000004,-0.6195933697306665
+image_generation,Generate one image,Syria,SYR,2024,706.2,1.223,0.8636826000000002,-0.06364582973663613
+video_generation,Generate one short video,Syria,SYR,2024,706.2,123.7,87.35694000000001,1.941297412856199
+agentic_task,One task delegated to an AI agent,Syria,SYR,2024,706.2,150.0,105.93,2.0250189722827594
+chat_short,Short chat answer,Taiwan,TWN,2025,633.2,0.34,0.21528800000000003,-0.6669801767674265
+image_generation,Generate one image,Taiwan,TWN,2025,633.2,1.223,0.7744036000000002,-0.11103263677339613
+video_generation,Generate one short video,Taiwan,TWN,2025,633.2,123.7,78.32684,1.893910605819439
+agentic_task,One task delegated to an AI agent,Taiwan,TWN,2025,633.2,150.0,94.98,1.9776321652459996
+chat_short,Short chat answer,Tajikistan,TJK,2025,72.6,0.34,0.024684,-1.6075844622576512
+image_generation,Generate one image,Tajikistan,TJK,2025,72.6,1.223,0.0887898,-1.0516369222636208
+video_generation,Generate one short video,Tajikistan,TJK,2025,72.6,123.7,8.98062,0.9533063203292144
+agentic_task,One task delegated to an AI agent,Tajikistan,TJK,2025,72.6,150.0,10.889999999999999,1.037027879755775
+chat_short,Short chat answer,Tanzania,TZA,2024,345.0,0.34,0.11730000000000002,-0.9307019878844707
+image_generation,Generate one image,Tanzania,TZA,2024,345.0,1.223,0.42193500000000006,-0.3747544478904403
+video_generation,Generate one short video,Tanzania,TZA,2024,345.0,123.7,42.676500000000004,1.6301887947023948
+agentic_task,One task delegated to an AI agent,Tanzania,TZA,2024,345.0,150.0,51.75,1.7139103541289553
+chat_short,Short chat answer,Thailand,THA,2025,545.7,0.34,0.18553800000000004,-0.7315671291745988
+image_generation,Generate one image,Thailand,THA,2025,545.7,1.223,0.6673911000000001,-0.17561958918056844
+video_generation,Generate one short video,Thailand,THA,2025,545.7,123.7,67.50309000000001,1.8293236534122668
+agentic_task,One task delegated to an AI agent,Thailand,THA,2025,545.7,150.0,81.855,1.9130452128388273
+chat_short,Short chat answer,Togo,TGO,2024,422.5,0.34,0.14365,-0.8426943696720337
+image_generation,Generate one image,Togo,TGO,2024,422.5,1.223,0.5167175,-0.28674682967800336
+video_generation,Generate one short video,Togo,TGO,2024,422.5,123.7,52.26325,1.7181964129148317
+agentic_task,One task delegated to an AI agent,Togo,TGO,2024,422.5,150.0,63.375,1.8019179723413923
+chat_short,Short chat answer,Tonga,TON,2024,571.4,0.34,0.194276,-0.7115808469110206
+image_generation,Generate one image,Tonga,TON,2024,571.4,1.223,0.6988222000000001,-0.15563330691699032
+video_generation,Generate one short video,Tonga,TON,2024,571.4,123.7,70.68218,1.849309935675845
+agentic_task,One task delegated to an AI agent,Tonga,TON,2024,571.4,150.0,85.71,1.9330314951024055
+chat_short,Short chat answer,Trinidad and Tobago,TTO,2024,681.7,0.34,0.23177800000000004,-0.6349277889592886
+image_generation,Generate one image,Trinidad and Tobago,TTO,2024,681.7,1.223,0.8337191000000002,-0.07898024896525822
+video_generation,Generate one short video,Trinidad and Tobago,TTO,2024,681.7,123.7,84.32629000000001,1.925962993627577
+agentic_task,One task delegated to an AI agent,Trinidad and Tobago,TTO,2024,681.7,150.0,102.25500000000001,2.0096845530541376
+chat_short,Short chat answer,Tunisia,TUN,2025,560.3,0.34,0.190502,-0.7201004604901765
+image_generation,Generate one image,Tunisia,TUN,2025,560.3,1.223,0.6852469,-0.16415292049614616
+video_generation,Generate one short video,Tunisia,TUN,2025,560.3,123.7,69.30910999999999,1.840790322096689
+agentic_task,One task delegated to an AI agent,Tunisia,TUN,2025,560.3,150.0,84.04499999999999,1.9245118815232496
+chat_short,Short chat answer,Turkey,TUR,2025,474.7,0.34,0.161398,-0.7921018512393848
+image_generation,Generate one image,Turkey,TUR,2025,474.7,1.223,0.5805581000000001,-0.23615431124535444
+video_generation,Generate one short video,Turkey,TUR,2025,474.7,123.7,58.72039,1.7687889313474807
+agentic_task,One task delegated to an AI agent,Turkey,TUR,2025,474.7,150.0,71.205,1.8525104907740413
+chat_short,Short chat answer,Turkmenistan,TKM,2024,1306.3,0.34,0.44414200000000004,-0.3524781561085387
+image_generation,Generate one image,Turkmenistan,TKM,2024,1306.3,1.223,1.5976049,0.2034693838854916
+video_generation,Generate one short video,Turkmenistan,TKM,2024,1306.3,123.7,161.58931,2.208412626478327
+agentic_task,One task delegated to an AI agent,Turkmenistan,TKM,2024,1306.3,150.0,195.945,2.2921341859048874
+chat_short,Short chat answer,Turks and Caicos Islands,TCA,2024,629.6,0.34,0.21406400000000003,-0.6694563636067367
+image_generation,Generate one image,Turks and Caicos Islands,TCA,2024,629.6,1.223,0.7700008000000002,-0.11350882361270631
+video_generation,Generate one short video,Turks and Caicos Islands,TCA,2024,629.6,123.7,77.88152000000001,1.8914344189801289
+agentic_task,One task delegated to an AI agent,Turks and Caicos Islands,TCA,2024,629.6,150.0,94.44,1.9751559784066894
+chat_short,Short chat answer,Uganda,UGA,2024,58.5,0.34,0.01989,-1.7013652168755644
+image_generation,Generate one image,Uganda,UGA,2024,58.5,1.223,0.07154550000000001,-1.145417676881534
+video_generation,Generate one short video,Uganda,UGA,2024,58.5,123.7,7.2364500000000005,0.8595255657113011
+agentic_task,One task delegated to an AI agent,Uganda,UGA,2024,58.5,150.0,8.775,0.9432471251378617
+chat_short,Short chat answer,Ukraine,UKR,2022,250.5,0.34,0.08517000000000001,-1.0697133527544802
+image_generation,Generate one image,Ukraine,UKR,2022,250.5,1.223,0.3063615,-0.51376581276045
+video_generation,Generate one short video,Ukraine,UKR,2022,250.5,123.7,30.98685,1.4911774298323852
+agentic_task,One task delegated to an AI agent,Ukraine,UKR,2022,250.5,150.0,37.574999999999996,1.5748989892589458
+chat_short,Short chat answer,United Arab Emirates,ARE,2024,467.5,0.34,0.15895,-0.7987394677492082
+image_generation,Generate one image,United Arab Emirates,ARE,2024,467.5,1.223,0.5717525000000001,-0.24279192775517786
+video_generation,Generate one short video,United Arab Emirates,ARE,2024,467.5,123.7,57.829750000000004,1.7621513148376573
+agentic_task,One task delegated to an AI agent,United Arab Emirates,ARE,2024,467.5,150.0,70.125,1.8458728742642179
+chat_short,Short chat answer,United Kingdom,GBR,2025,217.4,0.34,0.07391600000000001,-1.131261543207469
+image_generation,Generate one image,United Kingdom,GBR,2025,217.4,1.223,0.2658802,-0.5753140032134387
+video_generation,Generate one short video,United Kingdom,GBR,2025,217.4,123.7,26.892380000000003,1.4296292393793966
+agentic_task,One task delegated to an AI agent,United Kingdom,GBR,2025,217.4,150.0,32.61,1.513350798805957
+chat_short,Short chat answer,United States,USA,2025,384.4,0.34,0.130696,-0.8837377039612371
+image_generation,Generate one image,United States,USA,2025,384.4,1.223,0.4701212,-0.3277901639672068
+video_generation,Generate one short video,United States,USA,2025,384.4,123.7,47.55028,1.6771530786256283
+agentic_task,One task delegated to an AI agent,United States,USA,2025,384.4,150.0,57.66,1.760874638052189
+chat_short,Short chat answer,United States Virgin Islands,VIR,2023,632.4,0.34,0.215016,-0.6675292216975734
+image_generation,Generate one image,United States Virgin Islands,VIR,2023,632.4,1.223,0.7734252,-0.11158168170354307
+video_generation,Generate one short video,United States Virgin Islands,VIR,2023,632.4,123.7,78.22788,1.893361560889292
+agentic_task,One task delegated to an AI agent,United States Virgin Islands,VIR,2023,632.4,150.0,94.86,1.9770831203158528
+chat_short,Short chat answer,Uruguay,URY,2025,80.4,0.34,0.027336000000000003,-1.5632650342092935
+image_generation,Generate one image,Uruguay,URY,2025,80.4,1.223,0.09832920000000002,-1.0073174942152632
+video_generation,Generate one short video,Uruguay,URY,2025,80.4,123.7,9.945480000000002,0.997625748377572
+agentic_task,One task delegated to an AI agent,Uruguay,URY,2025,80.4,150.0,12.06,1.0813473078041325
+chat_short,Short chat answer,Uzbekistan,UZB,2025,1000.0,0.34,0.34,-0.46852108295774486
+image_generation,Generate one image,Uzbekistan,UZB,2025,1000.0,1.223,1.223,0.08742645703628549
+video_generation,Generate one short video,Uzbekistan,UZB,2025,1000.0,123.7,123.7,2.0923696996291206
+agentic_task,One task delegated to an AI agent,Uzbekistan,UZB,2025,1000.0,150.0,150.0,2.1760912590556813
+chat_short,Short chat answer,Vanuatu,VUT,2023,500.0,0.34,0.17,-0.7695510786217261
+image_generation,Generate one image,Vanuatu,VUT,2023,500.0,1.223,0.6115,-0.2136035386276957
+video_generation,Generate one short video,Vanuatu,VUT,2023,500.0,123.7,61.85,1.7913397039651395
+agentic_task,One task delegated to an AI agent,Vanuatu,VUT,2023,500.0,150.0,75.0,1.8750612633917
+chat_short,Short chat answer,Venezuela,VEN,2024,85.9,0.34,0.029206000000000003,-1.5345279191265024
+image_generation,Generate one image,Venezuela,VEN,2024,85.9,1.223,0.10505570000000002,-0.9785803791324722
+video_generation,Generate one short video,Venezuela,VEN,2024,85.9,123.7,10.62583,1.026362863460363
+agentic_task,One task delegated to an AI agent,Venezuela,VEN,2024,85.9,150.0,12.885,1.1100844228869235
+chat_short,Short chat answer,Vietnam,VNM,2025,460.7,0.34,0.156638,-0.8051028707050653
+image_generation,Generate one image,Vietnam,VNM,2025,460.7,1.223,0.5634361,-0.2491553307110349
+video_generation,Generate one short video,Vietnam,VNM,2025,460.7,123.7,56.98859,1.7557879118818003
+agentic_task,One task delegated to an AI agent,Vietnam,VNM,2025,460.7,150.0,69.10499999999999,1.8395094713083608
+chat_short,Short chat answer,Yemen,YEM,2024,592.4,0.34,0.201416,-0.695906033108574
+image_generation,Generate one image,Yemen,YEM,2024,592.4,1.223,0.7245052000000001,-0.13995849311454361
+video_generation,Generate one short video,Yemen,YEM,2024,592.4,123.7,73.27988,1.8649847494782916
+agentic_task,One task delegated to an AI agent,Yemen,YEM,2024,592.4,150.0,88.86,1.948706308904852
+chat_short,Short chat answer,Zambia,ZMB,2024,119.7,0.34,0.040698000000000005,-1.390426932551334
+image_generation,Generate one image,Zambia,ZMB,2024,119.7,1.223,0.14639310000000003,-0.8344793925573037
+video_generation,Generate one short video,Zambia,ZMB,2024,119.7,123.7,14.806890000000001,1.1704638500355313
+agentic_task,One task delegated to an AI agent,Zambia,ZMB,2024,119.7,150.0,17.955,1.254185409462092
+chat_short,Short chat answer,Zimbabwe,ZWE,2024,384.0,0.34,0.13056,-0.884189858590214
+image_generation,Generate one image,Zimbabwe,ZWE,2024,384.0,1.223,0.46963200000000005,-0.3282423185961837
+video_generation,Generate one short video,Zimbabwe,ZWE,2024,384.0,123.7,47.5008,1.6767009239966515
+agentic_task,One task delegated to an AI agent,Zimbabwe,ZWE,2024,384.0,150.0,57.599999999999994,1.760422483423212

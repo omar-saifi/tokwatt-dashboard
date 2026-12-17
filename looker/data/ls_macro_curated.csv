@@ -1,0 +1,13 @@
+series_group,series,year_label,year_num,value,value_low,value_high,unit,kind,source_id
+World data-centre electricity,IEA 2025,2024,2024,415.0,,,TWh,estimate,IEA2025
+World data-centre electricity,IEA 2025,2030,2030,945.0,,,TWh,projection,IEA2025
+World data-centre electricity,IEA 2025,2035,2035,1200.0,700.0,1700.0,TWh,projection,IEA2025
+World data-centre electricity,Gartner 2026,2025,2025,447.0,,,TWh,estimate,GARTNER2026
+World data-centre electricity,Gartner 2026,2026,2026,565.0,,,TWh,forecast,GARTNER2026
+World data-centre electricity,Gartner 2026,2030,2030,1200.0,,,TWh,forecast,GARTNER2026
+Server electricity,AI-optimised servers,2025,2025,95.0,,,TWh,estimate,GARTNER2026
+Server electricity,AI-optimised servers,2026,2026,175.0,,,TWh,forecast,GARTNER2026
+Server electricity,AI-optimised servers,2027,2027,258.0,,,TWh,forecast,GARTNER2026
+Server electricity,Conventional servers,2025,2025,193.0,,,TWh,estimate,GARTNER2026
+Server electricity,Conventional servers,2026,2026,195.0,,,TWh,forecast,GARTNER2026
+Server electricity,Conventional servers,2027,2027,200.0,,,TWh,forecast,GARTNER2026

@@ -1,0 +1,33 @@
+task_id,task_label,task_order,equivalent,equivalent_order,value,log10_value,value_display,task_energy_wh,equivalent_energy_wh
+text_classification,Text classification,1,Smartphone charges,1,0.00010272727272727273,-3.9883142416748054,0.000103,0.00226,22.0
+text_classification,Text classification,1,Hours of 10 W LED,2,0.000226,-3.6458915608525992,0.000226,0.00226,10.0
+text_classification,Text classification,1,Litres of water boiled,3,2.4301075268817204e-05,-4.6143745094065345,2.43e-05,0.00226,93.0
+text_classification,Text classification,1,E-bike kilometres,4,0.00014552479072762396,-3.8370630165811574,0.000146,0.00226,15.53
+chat_short,Short chat answer,2,Smartphone charges,1,0.015454545454545455,-1.810943763779951,0.0155,0.34,22.0
+chat_short,Short chat answer,2,Hours of 10 W LED,2,0.034,-1.4685210829577449,0.034,0.34,10.0
+chat_short,Short chat answer,2,Litres of water boiled,3,0.003655913978494624,-2.43700403151168,0.00366,0.34,93.0
+chat_short,Short chat answer,2,E-bike kilometres,4,0.02189311010946555,-1.6596925386863033,0.0219,0.34,15.53
+chat_reasoning,Reasoning answer,3,Smartphone charges,1,0.21554545454545454,-0.6664611311800369,0.216,4.742,22.0
+chat_reasoning,Reasoning answer,3,Hours of 10 W LED,2,0.4742,-0.32403845035783063,0.474,4.742,10.0
+chat_reasoning,Reasoning answer,3,Litres of water boiled,3,0.050989247311827954,-1.2925213989117659,0.051,4.742,93.0
+chat_reasoning,Reasoning answer,3,E-bike kilometres,4,0.30534449452672247,-0.5152099060863892,0.305,4.742,15.53
+long_document,Chat over a long document,4,Smartphone charges,1,0.13068181818181818,-0.8837848317965569,0.131,2.875,22.0
+long_document,Chat over a long document,4,Hours of 10 W LED,2,0.2875,-0.5413621509743507,0.287,2.875,10.0
+long_document,Chat over a long document,4,Litres of water boiled,3,0.030913978494623656,-1.5098450995282857,0.0309,2.875,93.0
+long_document,Chat over a long document,4,E-bike kilometres,4,0.18512556342562783,-0.7325336067029092,0.185,2.875,15.53
+image_generation,Generate one image,5,Smartphone charges,1,0.055590909090909094,-1.2549962237859207,0.0556,1.223,22.0
+image_generation,Generate one image,5,Hours of 10 W LED,2,0.1223,-0.9125735429637145,0.122,1.223,10.0
+image_generation,Generate one image,5,Litres of water boiled,3,0.013150537634408602,-1.8810564915176498,0.0132,1.223,93.0
+image_generation,Generate one image,5,E-bike kilometres,4,0.07875080489375404,-1.103744998692273,0.0788,1.223,15.53
+video_generation,Generate one short video,6,Smartphone charges,1,5.622727272727273,0.7499470188069144,5.62,123.7,22.0
+video_generation,Generate one short video,6,Hours of 10 W LED,2,12.370000000000001,1.0923696996291208,12.4,123.7,10.0
+video_generation,Generate one short video,6,Litres of water boiled,3,1.3301075268817204,0.12388675107518553,1.33,123.7,93.0
+video_generation,Generate one short video,6,E-bike kilometres,4,7.965228589826143,0.9011982439005621,7.97,123.7,15.53
+agentic_task,One task delegated to an AI agent,7,Smartphone charges,1,6.818181818181818,0.8336685782334751,6.82,150.0,22.0
+agentic_task,One task delegated to an AI agent,7,Hours of 10 W LED,2,15.0,1.1760912590556813,15,150.0,10.0
+agentic_task,One task delegated to an AI agent,7,Litres of water boiled,3,1.6129032258064515,0.20760831050174608,1.61,150.0,93.0
+agentic_task,One task delegated to an AI agent,7,E-bike kilometres,4,9.658725048293626,0.9849198033271227,9.66,150.0,15.53
+agentic_coding_day,One developer-day of coding agents,8,Smartphone charges,1,97.72727272727273,1.9900157790933992,97.7,2150.0,22.0
+agentic_coding_day,One developer-day of coding agents,8,Hours of 10 W LED,2,215.0,2.3324384599156054,215,2150.0,10.0
+agentic_coding_day,One developer-day of coding agents,8,Litres of water boiled,3,23.118279569892472,1.3639555113616701,23.1,2150.0,93.0
+agentic_coding_day,One developer-day of coding agents,8,E-bike kilometres,4,138.44172569220862,2.1412670041870467,138,2150.0,15.53

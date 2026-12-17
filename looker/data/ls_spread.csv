@@ -1,0 +1,4 @@
+scope,scope_order,n_rows,spread_x,min_wh,max_wh,range_display
+All short-chat estimates,1,33,103.47331859804233,0.03167,3.277,0.0317 to 3.28 Wh
+Reference set,2,7,3.9583333333333335,0.24,0.95,0.24 to 0.95 Wh
+Five independent production estimates,3,5,1.7625,0.24,0.423,0.24 to 0.423 Wh

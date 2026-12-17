@@ -1,0 +1,21 @@
+file,grain,use
+ls_estimates.csv,one row per published estimate,"Use for evidence, method, boundary, token and harmonization charts"
+ls_ladder.csv,one row per task,Energy ladder bar + range table
+ls_spread.csv,three scopes of short-chat evidence,Spread decomposition bar
+ls_chat_harmonization.csv,one row per short-chat estimate,Before/after harmonization grouped bar
+ls_sources.csv,one row per source x family,Who supplies the evidence (stacked bar)
+ls_method.csv,one row per method,Methods used (bar)
+ls_boundary.csv,one row per component x state,Boundary completeness (stacked bar)
+ls_coverage.csv,one row per task,Evidence thinness (scatter)
+ls_prompt_reasoning.csv,one row per prompt size,Prompt length and reasoning (line)
+ls_token_factors.csv,one row per token factor,Wh per million tokens (bar)
+ls_carbon_focus.csv,task x 7 focus grids,Carbon bar/heatmap
+ls_carbon_geo.csv,task x 212 countries,Filled geo map
+ls_equivalents.csv,task x equivalent,Everyday equivalents (heatmap/table)
+ls_macro.csv,full macro table,Macro reference
+ls_macro_curated.csv,curated macro series,Grid-scale line/column charts
+ls_profiles.csv,profile x task components,Daily-use stacked bar
+ls_profiles_total.csv,one row per profile,Profile scorecards
+ls_sensitivity.csv,task x scenario,Parameter sensitivity
+ls_qa.csv,one row per check,Integrity scorecard/table
+ls_kpis.csv,one row,KPI scorecards

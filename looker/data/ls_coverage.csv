@@ -1,0 +1,21 @@
+task_id,task_label,family,n_rows,n_with_energy,n_sources,n_ref,family_order,single_source,single_estimate
+agentic_coding_day,One developer-day of coding agents,agentic,2,2,2,2,4,No,No
+agentic_coding_session,One coding-agent session,agentic,3,3,2,2,4,No,No
+agentic_task,One task delegated to an AI agent,agentic,1,1,1,1,4,Yes,Yes
+ai_search_query,AI-generated search answer,text,1,0,1,0,1,Yes,Yes
+chat_medium,Longer chat answer,text,23,23,1,3,1,Yes,No
+chat_reasoning,Reasoning answer,text,27,27,2,10,1,No,No
+chat_short,Short chat answer,text,34,33,9,7,1,No,No
+extractive_qa,Extractive question answering,classic,1,1,1,1,5,Yes,Yes
+image_captioning,Image captioning,classic,1,1,1,1,5,Yes,Yes
+image_classification,Image classification,classic,1,1,1,1,5,Yes,Yes
+image_generation,Generate one image,image,4,4,2,3,2,No,No
+long_document,Chat over a long document,text,20,20,2,3,1,No,No
+masked_lm,Masked language modelling,classic,1,1,1,1,5,Yes,Yes
+object_detection,Object detection,classic,1,1,1,1,5,Yes,Yes
+summarization,Summarization,classic,1,1,1,1,5,Yes,Yes
+text_classification,Text classification,classic,1,1,1,1,5,Yes,Yes
+text_generation_10tok,Short text generation (10 tokens),classic,1,1,1,1,5,Yes,Yes
+token_classification,Token classification,classic,1,1,1,1,5,Yes,Yes
+very_long_input,Very long input,text,1,1,1,1,1,Yes,Yes
+video_generation,Generate one short video,video,9,9,2,3,3,No,No
