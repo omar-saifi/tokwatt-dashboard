@@ -33,7 +33,7 @@ def render(bundle: dict) -> None:
             manufacturing?) and <b>what work is being done</b> (a one-line answer? a reasoning
             chain? an agent that makes dozens of calls?).
           </div>
-          <div class="tw-lede" style="margin-top:.55rem;color:#6b6b6b;font-size:.93rem">
+          <div class="tw-lede" style="margin-top:.55rem;color:#93aab4;font-size:.88rem">
             Every number below is recomputed from the released CSVs. Move a control and the
             analysis re-runs &mdash; nothing is a screenshot.
           </div>

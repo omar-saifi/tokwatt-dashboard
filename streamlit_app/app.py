@@ -20,34 +20,6 @@ st.set_page_config(
 
 apply_theme()
 
-# Kept in the main script (not only in theme.py) so Streamlit hot-reloads it.
-st.markdown(
-    """
-<style>
-.block-container { padding-top: 2.75rem !important; }
-.tw-topbar {
-  position: sticky !important; top: 4.75rem !important; z-index: 999 !important;
-  display: flex !important; align-items: center !important;
-  justify-content: space-between !important; gap: 18px !important;
-  padding: 12px 16px !important; margin: 0 0 16px !important;
-  background: #0e2a37 !important;
-  border: 1px solid #1d4a5d !important;
-  border-top: 4px solid #56b4e9 !important;
-  border-radius: 12px !important;
-  box-shadow: 0 12px 30px rgba(9, 28, 38, .25) !important;
-}
-.tw-topbar * { color: #eaf6fa !important; }
-.tw-topbar-brand { color: #ffffff !important; font-weight: 800 !important; font-size: 1rem !important; }
-.tw-topbar-sep { color: #6f9bad !important; }
-.tw-topbar-page { color: #8ed6f0 !important; font-weight: 700 !important; }
-.tw-chip { background: rgba(255,255,255,.10) !important; border-color: rgba(255,255,255,.18) !important; color: #cfe6ef !important; }
-.tw-pill { background: #56b4e9 !important; color: #06202b !important; }
-.tw-live { background: rgba(0,158,115,.18) !important; border-color: rgba(0,158,115,.45) !important; color: #9ff0d2 !important; }
-</style>
-""",
-    unsafe_allow_html=True,
-)
-
 PAGES = {
     "Overview · the ladder": overview.render,
     "Evidence base": evidence.render,
@@ -103,7 +75,7 @@ st.markdown(
     f'<div class="tw-topbar-right">'
     f'<span class="tw-chip">{len(_E)} rows · {_E.source_id.nunique()} sources</span>'
     f'<span class="tw-pill">v0.1.0</span>'
-    f'<span class="tw-live"><span class="tw-live-dot"></span>Live data</span>'
+    f'<span class="tw-live"><span class="tw-live-dot"></span>Released data</span>'
     f'</div></div>',
     unsafe_allow_html=True,
 )

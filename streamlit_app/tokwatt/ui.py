@@ -10,22 +10,22 @@ import streamlit as st
 # --------------------------------------------------------------------------- #
 # Palette
 # --------------------------------------------------------------------------- #
-INK = "#122a35"
-MUTED = "#5f7280"
-GRID = "#dfe6e5"
-PAPER = "#ffffff"
-ACCENT = "#0072b2"
-ACCENT_DARK = "#005f8f"
+INK = "#e8f2f4"
+MUTED = "#93aab4"
+GRID = "rgba(158, 218, 229, .12)"
+PAPER = "#12212b"
+ACCENT = "#57c7d4"
+ACCENT_DARK = "#287f91"
 HAZARD = "#e69f00"
 BLUE_SOFT = "#9edae5"
 
 FAM_COLOR = {
-    "text": "#0072b2",
+    "text": "#57c7d4",
     "image": "#e69f00",
     "video": "#cc79a7",
     "agentic": "#d55e00",
-    "classic": "#009e73",
-    "other": "#999999",
+    "classic": "#4cc38a",
+    "other": "#93aab4",
 }
 FAM_LABEL = {
     "text": "Text", "image": "Image", "video": "Video",
@@ -34,8 +34,8 @@ FAM_LABEL = {
 FAM_ORDER = ["text", "image", "video", "agentic", "classic", "other"]
 
 STATE_COLOR = {
-    "yes": "#0072b2", "approx": "#56b4e9", "partial": "#e69f00",
-    "no": "#d55e00", "unknown": "#b9c6ca",
+    "yes": "#57c7d4", "approx": "#9edae5", "partial": "#f0b429",
+    "no": "#ef7f6e", "unknown": "#93aab4",
 }
 STATE_LABEL = {
     "yes": "Counted", "approx": "Approximate", "partial": "Partial",
@@ -62,15 +62,15 @@ def hex_to_rgba(value: str, alpha: float = 0.18) -> str:
 def style_fig(fig: go.Figure, height: int = 420, legend: bool = True,
               margin: dict | None = None) -> go.Figure:
     fig.update_layout(
-        template="plotly_white",
+        template="plotly_dark",
         height=height,
         font=dict(family=FONT, size=12.5, color=INK),
         title_font=dict(size=14, color=INK),
         paper_bgcolor="rgba(0,0,0,0)",
         plot_bgcolor="rgba(0,0,0,0)",
         margin=margin or dict(l=8, r=8, t=18, b=8),
-        hoverlabel=dict(font=dict(family=FONT, size=12, color="#ffffff"),
-                        bgcolor="#122a35", bordercolor="#122a35"),
+        hoverlabel=dict(font=dict(family=FONT, size=12, color=INK),
+                        bgcolor="#182c38", bordercolor="#35515d"),
         showlegend=legend,
     )
     if legend:
@@ -530,8 +530,8 @@ def carbon_map(carbon: pd.DataFrame, task_id: str,
             hoverinfo="skip", showlegend=False,
         ))
     fig.update_geos(projection_type="natural earth", showcountries=True,
-                    countrycolor="rgba(0,0,0,0.12)", showcoastlines=False,
-                    landcolor="#eef2f1", showframe=False, bgcolor="rgba(0,0,0,0)")
+                    countrycolor="rgba(158,218,229,0.12)", showcoastlines=False,
+                    landcolor="#182c38", showframe=False, bgcolor="rgba(0,0,0,0)")
     return style_fig(fig, height=430, legend=False, margin=dict(l=0, r=0, t=0, b=0))
 
 
